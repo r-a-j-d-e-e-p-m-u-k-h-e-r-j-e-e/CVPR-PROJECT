@@ -1,0 +1,33 @@
+
+=== AGGREGATE RESULTS ===
+
+Per-Frame   :
+  FCD:  0.018375 ± 0.000000  (lower is better)
+  HFTE: 0.001172 ± 0.000000  (lower is better)
+
+EMA-0.9     :
+  FCD:  0.004267 ± 0.000000  (lower is better)
+  HFTE: 0.000794 ± 0.000000  (lower is better)
+
+EC-TSS      :
+  FCD:  0.014021 ± 0.000000  (lower is better)
+  HFTE: 0.000767 ± 0.000000  (lower is better)
+
+Per-method extremes (FCD/HFTE):
+Per-Frame:
+  Lowest FCD:  desk_demo (0.018375)
+  Highest FCD: desk_demo (0.018375)
+  Lowest HFTE: desk_demo (0.001172)
+  Highest HFTE: desk_demo (0.001172)
+EMA-0.9:
+  Lowest FCD:  desk_demo (0.004267)
+  Highest FCD: desk_demo (0.004267)
+  Lowest HFTE: desk_demo (0.000794)
+  Highest HFTE: desk_demo (0.000794)
+EC-TSS:
+  Lowest FCD:  desk_demo (0.014021)
+  Highest FCD: desk_demo (0.014021)
+  Lowest HFTE: desk_demo (0.000767)
+  Highest HFTE: desk_demo (0.000767)
+
+Processed 2 frames in 9.64s (0.21 FPS).

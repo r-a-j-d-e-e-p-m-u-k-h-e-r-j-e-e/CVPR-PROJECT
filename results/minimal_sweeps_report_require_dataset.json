@@ -1,0 +1,172 @@
+{
+  "generated_at": "2025-11-10T02:08:01.367766+00:00",
+  "spec": "cvpr/scripts/specs/minimal_sweeps.json",
+  "runs": [
+    {
+      "name": "quick_list",
+      "runner": "quick",
+      "dataset": "datasets/does_not_exist",
+      "list_only": true,
+      "tags": [
+        "smoke",
+        "cpu",
+        "quick",
+        "preview"
+      ],
+      "summary_output": "results/sweeps/previews/quick_list_preview.json",
+      "run_id": null,
+      "env": {
+        "SWEEP_EXAMPLE_VAR": "quick_list"
+      },
+      "status": "skipped_missing_dataset",
+      "command": null,
+      "returncode": null,
+      "error": null,
+      "skip_reason": "dataset 'datasets/does_not_exist' not found on disk (--require-existing-dataset)",
+      "artifacts": null,
+      "started_at": "2025-11-10T02:08:01.356670+00:00",
+      "completed_at": "2025-11-10T02:08:01.356670+00:00",
+      "duration_seconds": 0.0
+    },
+    {
+      "name": "temporal_list",
+      "runner": "temporal",
+      "dataset": "datasets/does_not_exist",
+      "list_only": true,
+      "tags": [
+        "smoke",
+        "cpu",
+        "temporal"
+      ],
+      "summary_output": "results/sweeps/temporal_list_summary.json",
+      "run_id": null,
+      "env": null,
+      "status": "skipped_missing_dataset",
+      "command": null,
+      "returncode": null,
+      "error": null,
+      "skip_reason": "dataset 'datasets/does_not_exist' not found on disk (--require-existing-dataset)",
+      "artifacts": null,
+      "started_at": "2025-11-10T02:08:01.356753+00:00",
+      "completed_at": "2025-11-10T02:08:01.356753+00:00",
+      "duration_seconds": 0.0
+    }
+  ],
+  "options": {
+    "spec": "cvpr/scripts/specs/minimal_sweeps.json",
+    "dataset_override": "datasets/does_not_exist",
+    "summary_dir_override": null,
+    "summary_suffix_override": null,
+    "python_executable": null,
+    "skip_existing": false,
+    "skip_list_only": false,
+    "require_existing_dataset": true,
+    "dry_run": true,
+    "max_runs": null,
+    "fail_fast": false,
+    "only": [],
+    "exclude_runs": [],
+    "include_tags": [],
+    "exclude_tags": [],
+    "require_tags": [],
+    "append_tags": [],
+    "allowed_runners": [],
+    "name_patterns": [],
+    "exclude_name_patterns": [],
+    "dataset_patterns": [],
+    "exclude_dataset_patterns": [],
+    "extra_args_override": [],
+    "start_from": null,
+    "shuffle_seed": null,
+    "plan_output": null,
+    "env_files": [],
+    "spec_file": {
+      "path": "cvpr/scripts/specs/minimal_sweeps.json",
+      "size_bytes": 1030,
+      "sha256": "00d17ba8e8dc09b9fdaee8e5fbf82d82d7596daadebe98258ed29eca79153591",
+      "modified_at": "2025-11-10T01:07:43.261865+00:00"
+    },
+    "git": {
+      "root": "/home/rajdeepmukherjee/CLAUDE/CVPR-claude/cvpr",
+      "head": "2ac2fa2a6d5305c5afa80da0669a068d7926f2e9",
+      "branch": "main",
+      "describe": "2ac2fa2",
+      "is_dirty": true,
+      "status": [
+        "M ../../CODEBASE_OVERVIEW.md",
+        " M ../../IMPLEMENTATION_SUMMARY.md",
+        " M ../../README.md",
+        " M ../../repro.sh",
+        " M ../../results/README.md",
+        " M ../ablate.py",
+        " M ../demo_depth_matting.py",
+        " M ../evaluate.py",
+        " M ../evaluate_depth_matting.py",
+        " M ../evaluate_video.py",
+        " M ../generate_synthetic_suite.py",
+        " M ../run_webcam_demo.py",
+        " M ../../src/__init__.py",
+        " M ../../src/dataset.py",
+        " M ../../src/depth_stabilizer.py",
+        " M ../../src/matting_model.py",
+        " M ../../src/metrics.py",
+        " M ../../src/stabilizer.py",
+        " M ../../src/video_dataset.py",
+        " M ../../test_depth_integration.py",
+        "?? ../../Makefile",
+        "?? ../../cuda-keyring_1.1-1_all.deb",
+        "?? ../../models/modnet.onnx",
+        "?? ../../results/synthetic_ab_shift/",
+        "?? ../benchmark_comprehensive.py",
+        "?? ../compare_videos.py",
+        "?? ../create_test_clip.py",
+        "?? ../download_from_gdrive.sh",
+        "?? ../download_public_datasets.sh",
+        "?? ../download_videomatting108.sh",
+        "?? ../plot_temporal_metrics.py",
+        "?? ../prepare_video_benchmark.py",
+        "?? ../profile_performance.py",
+        "?? ../run_benchmark_sweeps.py",
+        "?? ./",
+        "?? ../sweep_notebook_utils.py",
+        "?? ../train_selfsupervised.py",
+        "?? ../../src/edge_utils.py",
+        "?? ../../src/face_prior.py",
+        "?? ../../src/flow_utils.py",
+        "?? ../../src/learned_fusion.py",
+        "?? ../../src/manifest.py",
+        "?? ../../src/multiscale_fusion.py",
+        "?? ../../src/sequence_filter.py",
+        "?? ../../src/trimap_propagator.py",
+        "?? ../../src/utils.py",
+        "?? ../../tests/"
+      ]
+    }
+  },
+  "summary": {
+    "total_runs": 2,
+    "status_counts": {
+      "skipped_missing_dataset": 2
+    },
+    "runner_counts": {
+      "quick": 1,
+      "temporal": 1
+    },
+    "dataset_counts": {
+      "datasets/does_not_exist": 2
+    },
+    "tag_counts": {
+      "smoke": 2,
+      "cpu": 2,
+      "quick": 1,
+      "preview": 1,
+      "temporal": 1
+    },
+    "total_duration_seconds": 0,
+    "longest_run_seconds": null,
+    "longest_run": null,
+    "skip_reason_counts": {
+      "dataset 'datasets/does_not_exist' not found on disk (--require-existing-dataset)": 2
+    }
+  }
+}

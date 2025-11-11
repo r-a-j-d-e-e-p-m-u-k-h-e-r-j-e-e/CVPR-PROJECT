@@ -1,0 +1,109 @@
+{
+  "generated_at": "2025-11-10T01:10:36.114936+00:00",
+  "spec": "cvpr/scripts/specs/minimal_sweeps.json",
+  "runs": [
+    {
+      "name": "quick_list",
+      "runner": "quick",
+      "dataset": "datasets/benchmark_minimal",
+      "list_only": true,
+      "tags": [
+        "smoke",
+        "cpu",
+        "quick",
+        "preview"
+      ],
+      "summary_output": "results/sweeps/previews/quick_list_preview.json",
+      "run_id": "20251109-201030",
+      "env": {
+        "SWEEP_EXAMPLE_VAR": "quick_list"
+      },
+      "status": "completed",
+      "command": [
+        "/home/rajdeepmukherjee/CLAUDE/CVPR-claude/env/bin/python",
+        "/home/rajdeepmukherjee/CLAUDE/CVPR-claude/quick_benchmark.py",
+        "--dataset",
+        "datasets/benchmark_minimal",
+        "--summary-output",
+        "results/sweeps/previews/quick_list_preview.json",
+        "--list-sequences",
+        "--auto-console-report-output",
+        "--auto-manifest-output",
+        "--run-id",
+        "20251109-201030",
+        "--cpu-only",
+        "--sequence-patterns",
+        "vid_test_*",
+        "--sequence-sample-count",
+        "1",
+        "--sequence-sample-seed",
+        "1"
+      ],
+      "returncode": 0,
+      "error": null,
+      "skip_reason": null,
+      "artifacts": {
+        "summary": "results/sweeps/previews/quick_list_preview.json",
+        "manifest": "results/sweeps/previews/quick_list_preview_manifest.json",
+        "console_report": "results/sweeps/previews/quick_list_preview.json.console.txt"
+      },
+      "started_at": "2025-11-10T01:10:30.602230+00:00",
+      "completed_at": "2025-11-10T01:10:32.741201+00:00",
+      "duration_seconds": 2.138971
+    },
+    {
+      "name": "temporal_list",
+      "runner": "temporal",
+      "dataset": "datasets/benchmark_minimal",
+      "list_only": true,
+      "tags": [
+        "smoke",
+        "cpu",
+        "temporal"
+      ],
+      "summary_output": "results/sweeps/temporal_list_summary.json",
+      "run_id": "20251109-201032",
+      "env": null,
+      "status": "completed",
+      "command": [
+        "/home/rajdeepmukherjee/CLAUDE/CVPR-claude/env/bin/python",
+        "/home/rajdeepmukherjee/CLAUDE/CVPR-claude/run_temporal_benchmark.py",
+        "--dataset",
+        "datasets/benchmark_minimal",
+        "--summary-output",
+        "results/sweeps/temporal_list_summary.json",
+        "--list-sequences",
+        "--auto-console-report-output",
+        "--auto-manifest-output",
+        "--run-id",
+        "20251109-201032",
+        "--cpu-only",
+        "--sequence-patterns",
+        "vid_test_*",
+        "--max-frames",
+        "3",
+        "--allow-missing-alpha"
+      ],
+      "returncode": 0,
+      "error": null,
+      "skip_reason": null,
+      "artifacts": {
+        "summary": "results/sweeps/temporal_list_summary.json",
+        "manifest": "results/sweeps/temporal_list_summary_manifest.json",
+        "console_report": "results/sweeps/temporal_list_summary.json.console.txt"
+      },
+      "started_at": "2025-11-10T01:10:32.741293+00:00",
+      "completed_at": "2025-11-10T01:10:36.114846+00:00",
+      "duration_seconds": 3.373553
+    }
+  ],
+  "summary": {
+    "total_runs": 2,
+    "status_counts": {
+      "completed": 2
+    },
+    "total_duration_seconds": 5.512524,
+    "longest_run_seconds": 3.373553,
+    "longest_run": "temporal_list"
+  }
+}

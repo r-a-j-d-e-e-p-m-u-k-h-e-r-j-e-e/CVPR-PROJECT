@@ -1,0 +1,20 @@
+Selection manifest written to results/quick_console_capture_manifest.json
+
+=== QUICK TEMPORAL BENCHMARK SETUP ===
+Dataset: datasets/benchmark_minimal (1 sequence(s) selected)
+Model: modnet (cvpr/models/modnet.onnx)
+Providers: CPUExecutionProvider
+Run ID: 20251109-191755
+Metrics: mean Flow-Compensated Delta (FCD) and High-Frequency Temporal Energy (HFTE)
+
+--- Sequence 'vid_test_10s' (index 0, 3 frames) ---
+Processing frames for FCD/HFTE...
+Per-frame   : FCD=0.045218  HFTE=0.001274
+EMA-0.90    : FCD=0.008446  HFTE=0.000787
+EC-TSS      : FCD=0.034195  HFTE=0.001213
+
+Processed 1 sequence(s).
+
+Metrics written to results/quick_console_capture.csv
+
+Summary written to results/quick_console_capture_summary.json

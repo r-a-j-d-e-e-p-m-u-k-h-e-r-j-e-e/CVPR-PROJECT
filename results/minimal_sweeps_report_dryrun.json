@@ -1,0 +1,65 @@
+{
+  "generated_at": "2025-11-10T01:15:25.769335+00:00",
+  "spec": "cvpr/scripts/specs/minimal_sweeps.json",
+  "runs": [
+    {
+      "name": "quick_list",
+      "runner": "quick",
+      "dataset": "datasets/benchmark_minimal",
+      "list_only": true,
+      "tags": [
+        "smoke",
+        "cpu",
+        "quick",
+        "preview"
+      ],
+      "summary_output": "results/sweeps/previews/quick_list_preview.json",
+      "run_id": null,
+      "env": {
+        "SWEEP_EXAMPLE_VAR": "quick_list"
+      },
+      "status": "dry_run",
+      "command": null,
+      "returncode": null,
+      "error": null,
+      "skip_reason": "dry run (no harness execution requested)",
+      "artifacts": null,
+      "started_at": "2025-11-10T01:15:25.769193+00:00",
+      "completed_at": "2025-11-10T01:15:25.769193+00:00",
+      "duration_seconds": 0.0
+    },
+    {
+      "name": "temporal_list",
+      "runner": "temporal",
+      "dataset": "datasets/benchmark_minimal",
+      "list_only": true,
+      "tags": [
+        "smoke",
+        "cpu",
+        "temporal"
+      ],
+      "summary_output": "results/sweeps/temporal_list_summary.json",
+      "run_id": null,
+      "env": null,
+      "status": "skipped_missing_tag",
+      "command": null,
+      "returncode": null,
+      "error": null,
+      "skip_reason": "missing required tag(s): preview",
+      "artifacts": null,
+      "started_at": "2025-11-10T01:15:25.769321+00:00",
+      "completed_at": "2025-11-10T01:15:25.769321+00:00",
+      "duration_seconds": 0.0
+    }
+  ],
+  "summary": {
+    "total_runs": 2,
+    "status_counts": {
+      "dry_run": 1,
+      "skipped_missing_tag": 1
+    },
+    "total_duration_seconds": 0,
+    "longest_run_seconds": null,
+    "longest_run": null
+  }
+}

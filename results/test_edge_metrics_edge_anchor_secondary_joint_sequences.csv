@@ -1,0 +1,3 @@
+sequence,metrics_evaluated,anchor_better_metrics,anchor_worse_metrics,within_tolerance_metrics,min_delta,max_delta,joint_all_better,joint_without_losses,joint_status,metrics_present,tolerance,dataset_label,dataset_root,dataset_fingerprint,dataset_pristine_passed,dataset_pristine_required
+seq1,2,2,0,0,0.08000000000000002,0.15999999999999998,True,True,anchor_joint_dominance,"FCD,HFTE",0.05,datasets/VideoMatting108,datasets/VideoMatting108,abc123fingerprint,True,True
+seq2,2,2,0,0,0.15,0.25000000000000006,True,True,anchor_joint_dominance,"FCD,HFTE",0.05,datasets/VideoMatting108,datasets/VideoMatting108,abc123fingerprint,True,True

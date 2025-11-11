@@ -1,0 +1,5 @@
+sequence,anchor_method,best_competitor_method,anchor_value,competitor_value,delta,metric_label,tolerance,harmony_status,dataset_label,dataset_root,dataset_fingerprint
+seq1,EC-TSS,EMA,0.3,0.2,-0.09999999999999998,FCD,0.05,anchor_worse,datasets/VideoMatting108,datasets/VideoMatting108,abc123fingerprint
+seq2,EC-TSS,EMA,0.35,0.25,-0.09999999999999998,FCD,0.05,anchor_worse,datasets/VideoMatting108,datasets/VideoMatting108,abc123fingerprint
+seq1,EC-TSS,EMA,0.6,0.5,-0.09999999999999998,HFTE,0.05,anchor_worse,datasets/VideoMatting108,datasets/VideoMatting108,abc123fingerprint
+seq2,EC-TSS,EMA,0.62,0.55,-0.06999999999999995,HFTE,0.05,anchor_worse,datasets/VideoMatting108,datasets/VideoMatting108,abc123fingerprint

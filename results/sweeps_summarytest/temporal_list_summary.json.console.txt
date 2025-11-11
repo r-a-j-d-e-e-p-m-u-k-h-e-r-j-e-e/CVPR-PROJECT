@@ -1,0 +1,6 @@
+Auto manifest output: results/sweeps_summarytest/temporal_list_summary_manifest.json
+Auto console report output: results/sweeps_summarytest/temporal_list_summary.json.console.txt
+Discovered sequences:
+- vid_test_10s (50 frames, planned 3 frames)
+Total sequences: 1
+Total planned frames: 3 frames (available 50 frames)

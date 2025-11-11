@@ -1,0 +1,2 @@
+method,edge_margin_mean,edge_margin_median,decisive_edge_wins,sequences_covered,dataset_label,dataset_root,dataset_fingerprint
+EC-TSS,14.2,14.2,2,2,datasets/VideoMatting108,datasets/VideoMatting108,abc123fingerprint

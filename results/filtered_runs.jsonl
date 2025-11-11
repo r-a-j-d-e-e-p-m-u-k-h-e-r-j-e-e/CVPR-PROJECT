@@ -1,0 +1,2 @@
+{"name": "quick_list", "runner": "quick", "dataset": "datasets/benchmark_minimal", "summary_output": "results/sweeps/previews/quick_list_preview.json", "list_only": true, "tags": ["smoke", "cpu", "quick", "preview"]}
+{"name": "temporal_list", "runner": "temporal", "dataset": "datasets/benchmark_minimal", "summary_output": "results/sweeps/temporal_list_summary.json", "list_only": true, "tags": ["smoke", "cpu", "temporal"]}

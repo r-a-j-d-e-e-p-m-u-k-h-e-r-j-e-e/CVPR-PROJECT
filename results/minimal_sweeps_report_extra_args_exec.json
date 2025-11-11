@@ -1,0 +1,85 @@
+{
+  "generated_at": "2025-11-10T01:26:58.040149+00:00",
+  "spec": "cvpr/scripts/specs/minimal_sweeps.json",
+  "runs": [
+    {
+      "name": "quick_list",
+      "runner": "quick",
+      "dataset": "datasets/benchmark_minimal",
+      "list_only": true,
+      "tags": [
+        "smoke",
+        "cpu",
+        "quick",
+        "preview"
+      ],
+      "summary_output": "results/sweeps/previews/quick_list_preview.json",
+      "run_id": "20251109-202654",
+      "env": {
+        "SWEEP_EXAMPLE_VAR": "quick_list"
+      },
+      "status": "completed",
+      "command": [
+        "/home/rajdeepmukherjee/CLAUDE/CVPR-claude/env/bin/python",
+        "/home/rajdeepmukherjee/CLAUDE/CVPR-claude/quick_benchmark.py",
+        "--dataset",
+        "datasets/benchmark_minimal",
+        "--summary-output",
+        "results/sweeps/previews/quick_list_preview.json",
+        "--list-sequences",
+        "--auto-console-report-output",
+        "--auto-manifest-output",
+        "--run-id",
+        "20251109-202654",
+        "--cpu-only",
+        "--sequence-patterns",
+        "vid_test_*",
+        "--sequence-sample-count",
+        "1",
+        "--sequence-sample-seed",
+        "1",
+        "--sequence-sample-count",
+        "2"
+      ],
+      "returncode": 0,
+      "error": null,
+      "skip_reason": null,
+      "artifacts": {
+        "summary": "results/sweeps/previews/quick_list_preview.json",
+        "manifest": "results/sweeps/previews/quick_list_preview_manifest.json",
+        "console_report": "results/sweeps/previews/quick_list_preview.json.console.txt"
+      },
+      "started_at": "2025-11-10T01:26:54.955680+00:00",
+      "completed_at": "2025-11-10T01:26:58.039927+00:00",
+      "duration_seconds": 3.084247
+    }
+  ],
+  "options": {
+    "spec": "cvpr/scripts/specs/minimal_sweeps.json",
+    "dataset_override": null,
+    "summary_dir_override": null,
+    "summary_suffix_override": null,
+    "python_executable": null,
+    "skip_existing": false,
+    "dry_run": false,
+    "max_runs": 1,
+    "fail_fast": false,
+    "only": [],
+    "exclude_runs": [],
+    "include_tags": [],
+    "exclude_tags": [],
+    "extra_args_override": [
+      "--sequence-sample-count",
+      "2"
+    ]
+  },
+  "summary": {
+    "total_runs": 1,
+    "status_counts": {
+      "completed": 1
+    },
+    "total_duration_seconds": 3.084247,
+    "longest_run_seconds": 3.084247,
+    "longest_run": "quick_list"
+  }
+}

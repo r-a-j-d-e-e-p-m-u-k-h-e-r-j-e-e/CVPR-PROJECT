@@ -1,0 +1,40 @@
+{
+  "allow_missing_alpha": false,
+  "alpha_dir": "alpha",
+  "available_frames": 60,
+  "benchmark_completed_at": "2025-11-09T13:41:32",
+  "benchmark_started_at": "2025-11-09T13:41:32",
+  "dataset": "datasets/video_benchmark_generated",
+  "duration_seconds": 0.011045,
+  "ema_decay": 0.9,
+  "frame_limit": 50,
+  "image_dir": "images",
+  "input_size": [
+    512,
+    512
+  ],
+  "max_frames": 50,
+  "mode": "list",
+  "notes": "",
+  "requested_sequences": [],
+  "run_id": "20251109-134132",
+  "sample_count": 1,
+  "sample_seed": 2,
+  "sequence_count": 1,
+  "sequences": [
+    {
+      "frame_count": 60,
+      "name": "desk_demo",
+      "planned_frames": 50
+    }
+  ],
+  "timestamp": "2025-11-09T13:41:32",
+  "total_frames": 50,
+  "versions": {
+    "numpy": "2.2.6",
+    "onnxruntime": "1.19.2",
+    "opencv": "4.12.0",
+    "python": "3.12.3",
+    "torch": "2.5.1+cu121"
+  }
+}

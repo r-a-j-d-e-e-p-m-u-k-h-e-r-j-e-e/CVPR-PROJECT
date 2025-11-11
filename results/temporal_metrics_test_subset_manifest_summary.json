@@ -1,0 +1,37 @@
+{
+  "20251110-021025": {
+    "manifest": {
+      "path": "/home/rajdeepmukherjee/CLAUDE/CVPR-claude/results/VideoMatting108_subset_hash_manifest.json",
+      "destination": "/home/rajdeepmukherjee/CLAUDE/CVPR-claude/datasets/VideoMatting108_subset_hash",
+      "source": "datasets/benchmark_fast",
+      "entry_count": 1,
+      "hash_files": true,
+      "hash_algorithm": "sha256",
+      "copy_mode": "copy",
+      "max_sequences": 1,
+      "max_frames": 2,
+      "shuffle_sequences": false,
+      "random_frames": false,
+      "even_frames": false,
+      "verified": true,
+      "verified_at": "2025-11-10T02:10:25",
+      "verification_skip_hash": true
+    },
+    "methods": {
+      "ectss": {
+        "count": 2,
+        "FCD_delta_mean": -0.016246672719717026,
+        "FCD_pct_delta_mean": -24.10855436889372,
+        "HFTE_delta_mean": -5.8697303757071495e-05,
+        "HFTE_pct_delta_mean": -4.919986764397791
+      },
+      "ema": {
+        "count": 2,
+        "FCD_delta_mean": -0.058219132013618946,
+        "FCD_pct_delta_mean": -86.39178825561889,
+        "HFTE_delta_mean": -0.0004086532280780375,
+        "HFTE_pct_delta_mean": -34.25316572790884
+      }
+    }
+  }
+}

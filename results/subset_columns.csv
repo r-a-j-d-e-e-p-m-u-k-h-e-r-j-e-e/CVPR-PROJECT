@@ -1,0 +1,3 @@
+name,run_id,dataset
+quick_list,,datasets/benchmark_minimal
+temporal_list,,datasets/benchmark_minimal

@@ -1,0 +1,195 @@
+{
+  "allow_missing_alpha": true,
+  "alpha_dir": "alpha",
+  "available_frames": 120,
+  "backend": "modnet",
+  "benchmark_completed_at": "2025-11-09T13:54:13",
+  "benchmark_started_at": "2025-11-09T13:54:04",
+  "cpu_only": true,
+  "dataset": "datasets/video_benchmark_generated",
+  "duration_seconds": 8.30271,
+  "ema_decay": 0.9,
+  "frame_limit": 2,
+  "frames_processed": 2,
+  "image_dir": "images",
+  "input_size": [
+    512,
+    512
+  ],
+  "max_frames": 2,
+  "method_extremes": {
+    "ectss": {
+      "highest_fcd": {
+        "FCD_mean": 0.014021034352481365,
+        "FCD_std": 0.0,
+        "HFTE_mean": 0.0007674185908399522,
+        "HFTE_std": 0.0,
+        "deltas": 1,
+        "frames": 2,
+        "method": "ectss",
+        "sequence": "desk_demo"
+      },
+      "highest_hfte": {
+        "FCD_mean": 0.014021034352481365,
+        "FCD_std": 0.0,
+        "HFTE_mean": 0.0007674185908399522,
+        "HFTE_std": 0.0,
+        "deltas": 1,
+        "frames": 2,
+        "method": "ectss",
+        "sequence": "desk_demo"
+      },
+      "lowest_fcd": {
+        "FCD_mean": 0.014021034352481365,
+        "FCD_std": 0.0,
+        "HFTE_mean": 0.0007674185908399522,
+        "HFTE_std": 0.0,
+        "deltas": 1,
+        "frames": 2,
+        "method": "ectss",
+        "sequence": "desk_demo"
+      },
+      "lowest_hfte": {
+        "FCD_mean": 0.014021034352481365,
+        "FCD_std": 0.0,
+        "HFTE_mean": 0.0007674185908399522,
+        "HFTE_std": 0.0,
+        "deltas": 1,
+        "frames": 2,
+        "method": "ectss",
+        "sequence": "desk_demo"
+      }
+    },
+    "ema": {
+      "highest_fcd": {
+        "FCD_mean": 0.004267195705324411,
+        "FCD_std": 0.0,
+        "HFTE_mean": 0.0007942165830172598,
+        "HFTE_std": 0.0,
+        "deltas": 1,
+        "frames": 2,
+        "method": "ema",
+        "sequence": "desk_demo"
+      },
+      "highest_hfte": {
+        "FCD_mean": 0.004267195705324411,
+        "FCD_std": 0.0,
+        "HFTE_mean": 0.0007942165830172598,
+        "HFTE_std": 0.0,
+        "deltas": 1,
+        "frames": 2,
+        "method": "ema",
+        "sequence": "desk_demo"
+      },
+      "lowest_fcd": {
+        "FCD_mean": 0.004267195705324411,
+        "FCD_std": 0.0,
+        "HFTE_mean": 0.0007942165830172598,
+        "HFTE_std": 0.0,
+        "deltas": 1,
+        "frames": 2,
+        "method": "ema",
+        "sequence": "desk_demo"
+      },
+      "lowest_hfte": {
+        "FCD_mean": 0.004267195705324411,
+        "FCD_std": 0.0,
+        "HFTE_mean": 0.0007942165830172598,
+        "HFTE_std": 0.0,
+        "deltas": 1,
+        "frames": 2,
+        "method": "ema",
+        "sequence": "desk_demo"
+      }
+    },
+    "per_frame": {
+      "highest_fcd": {
+        "FCD_mean": 0.018374592065811157,
+        "FCD_std": 0.0,
+        "HFTE_mean": 0.001172263058833778,
+        "HFTE_std": 0.0,
+        "deltas": 1,
+        "frames": 2,
+        "method": "per_frame",
+        "sequence": "desk_demo"
+      },
+      "highest_hfte": {
+        "FCD_mean": 0.018374592065811157,
+        "FCD_std": 0.0,
+        "HFTE_mean": 0.001172263058833778,
+        "HFTE_std": 0.0,
+        "deltas": 1,
+        "frames": 2,
+        "method": "per_frame",
+        "sequence": "desk_demo"
+      },
+      "lowest_fcd": {
+        "FCD_mean": 0.018374592065811157,
+        "FCD_std": 0.0,
+        "HFTE_mean": 0.001172263058833778,
+        "HFTE_std": 0.0,
+        "deltas": 1,
+        "frames": 2,
+        "method": "per_frame",
+        "sequence": "desk_demo"
+      },
+      "lowest_hfte": {
+        "FCD_mean": 0.018374592065811157,
+        "FCD_std": 0.0,
+        "HFTE_mean": 0.001172263058833778,
+        "HFTE_std": 0.0,
+        "deltas": 1,
+        "frames": 2,
+        "method": "per_frame",
+        "sequence": "desk_demo"
+      }
+    }
+  },
+  "mode": "benchmark",
+  "model": "cvpr/models/modnet.onnx",
+  "notes": "throughput-test",
+  "output_csv": "results/throughput_smoke.csv",
+  "overall_throughput_fps": 0.2408852049511545,
+  "providers": [
+    "CPUExecutionProvider"
+  ],
+  "requested_sequences": [
+    "desk_demo"
+  ],
+  "run_id": "throughput-smoke",
+  "sample_count": 0,
+  "sample_seed": null,
+  "sequence_count": 1,
+  "sequence_runtimes": [
+    {
+      "duration_seconds": 8.208241,
+      "frames_available": 120,
+      "frames_planned": 2,
+      "frames_processed": 2,
+      "reason": null,
+      "sequence": "desk_demo",
+      "sequence_completed_at": "2025-11-09T13:54:13",
+      "sequence_started_at": "2025-11-09T13:54:04",
+      "skipped": false,
+      "throughput_fps": 0.243657563173401
+    }
+  ],
+  "sequences": [
+    {
+      "frame_count": 120,
+      "name": "desk_demo",
+      "planned_frames": 2
+    }
+  ],
+  "skipped_sequences": [],
+  "summary_output": "results/throughput_summary.json",
+  "timestamp": "2025-11-09T13:54:04",
+  "total_frames": 2,
+  "versions": {
+    "numpy": "2.2.6",
+    "onnxruntime": "1.19.2",
+    "opencv": "4.12.0",
+    "python": "3.12.3",
+    "torch": "2.5.1+cu121"
+  }
+}

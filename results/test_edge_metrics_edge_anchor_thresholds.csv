@@ -1,0 +1,6 @@
+margin_threshold,sequences_meeting_threshold,coverage_rate_percent,dataset_label,dataset_root,dataset_fingerprint,dataset_pristine_passed,dataset_pristine_required
+0.0,2,100.0,datasets/VideoMatting108,datasets/VideoMatting108,abc123fingerprint,True,True
+0.25,2,100.0,datasets/VideoMatting108,datasets/VideoMatting108,abc123fingerprint,True,True
+0.5,2,100.0,datasets/VideoMatting108,datasets/VideoMatting108,abc123fingerprint,True,True
+1.0,2,100.0,datasets/VideoMatting108,datasets/VideoMatting108,abc123fingerprint,True,True
+2.0,2,100.0,datasets/VideoMatting108,datasets/VideoMatting108,abc123fingerprint,True,True

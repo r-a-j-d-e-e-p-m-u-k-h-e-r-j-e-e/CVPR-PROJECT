@@ -1,0 +1,63 @@
+{
+  "metric": "hair_fcd",
+  "metric_label": "Hair-weighted Flow-Compensated Delta",
+  "base_method": "Per-frame",
+  "target_method": "EC-TSS",
+  "top_k": 3,
+  "records": [
+    {
+      "sequence": "vid_test_10s",
+      "dataset": "datasets/benchmark_minimal",
+      "dataset_sequence_path": "/home/rajdeepmukherjee/CLAUDE/CVPR-claude/datasets/benchmark_minimal/vid_test_10s",
+      "pair_index": 0,
+      "baseline": 0.17990288138389587,
+      "target": 0.13433606922626495,
+      "delta": 0.04556681215763092,
+      "percent_reduction": 0.25328561614527795,
+      "run_id": "20251110-005359",
+      "frames": "0->1",
+      "frame_prev_index": 0,
+      "frame_curr_index": 1,
+      "frame_prev_path": "datasets/benchmark_minimal/vid_test_10s/images/000000.png",
+      "frame_curr_path": "datasets/benchmark_minimal/vid_test_10s/images/000001.png",
+      "hair_mask_pixels": 1825,
+      "edge_mask_pixels": 10593
+    },
+    {
+      "sequence": "vid_test_10s",
+      "dataset": "datasets/benchmark_minimal",
+      "dataset_sequence_path": "/home/rajdeepmukherjee/CLAUDE/CVPR-claude/datasets/benchmark_minimal/vid_test_10s",
+      "pair_index": 1,
+      "baseline": 0.18553414940834045,
+      "target": 0.14682048559188843,
+      "delta": 0.038713663816452026,
+      "percent_reduction": 0.20866058318594205,
+      "run_id": "20251110-005359",
+      "frames": "1->2",
+      "frame_prev_index": 1,
+      "frame_curr_index": 2,
+      "frame_prev_path": "datasets/benchmark_minimal/vid_test_10s/images/000001.png",
+      "frame_curr_path": "datasets/benchmark_minimal/vid_test_10s/images/000002.png",
+      "hair_mask_pixels": 1466,
+      "edge_mask_pixels": 10298
+    },
+    {
+      "sequence": "vid_test_10s",
+      "dataset": "datasets/benchmark_minimal",
+      "dataset_sequence_path": "/home/rajdeepmukherjee/CLAUDE/CVPR-claude/datasets/benchmark_minimal/vid_test_10s",
+      "pair_index": 2,
+      "baseline": 0.17282696068286896,
+      "target": 0.1389208883047104,
+      "delta": 0.03390607237815857,
+      "percent_reduction": 0.19618508735089632,
+      "run_id": "20251110-005359",
+      "frames": "2->3",
+      "frame_prev_index": 2,
+      "frame_curr_index": 3,
+      "frame_prev_path": "datasets/benchmark_minimal/vid_test_10s/images/000002.png",
+      "frame_curr_path": "datasets/benchmark_minimal/vid_test_10s/images/000003.png",
+      "hair_mask_pixels": 1262,
+      "edge_mask_pixels": 10053
+    }
+  ]
+}

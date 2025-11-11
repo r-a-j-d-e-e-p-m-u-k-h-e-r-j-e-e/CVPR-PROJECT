@@ -1,0 +1,196 @@
+{
+  "aliases": {
+    "env-vars": "env",
+    "environment": "env",
+    "extra-args": "extra_args",
+    "list-only": "list_only",
+    "run-id": "run_id",
+    "summary": "summary_output",
+    "summary-output": "summary_output",
+    "tag": "tags"
+  },
+  "column_details": {
+    "dataset": "Resolved dataset path or identifier.",
+    "env": "Environment overrides emitted as KEY=VALUE pairs.",
+    "extra_args": "Additional CLI args (serialized as a single string).",
+    "list_only": "Flag indicating preview/list_only runs.",
+    "name": "Run name defined in the spec.",
+    "position": "1-based order of the run after filtering.",
+    "run_id": "Deterministic identifier passed to harnesses.",
+    "runner": "Harness used for the run (quick/temporal).",
+    "summary_output": "Summary artifact path if provided.",
+    "tags": "Attached tag list for the run."
+  },
+  "column_presets": {
+    "dataset": [
+      "metadata",
+      "plan"
+    ],
+    "env": [
+      "metadata"
+    ],
+    "extra_args": [
+      "metadata"
+    ],
+    "list_only": [
+      "metadata"
+    ],
+    "name": [
+      "ids",
+      "metadata",
+      "minimal",
+      "names",
+      "plan"
+    ],
+    "position": [
+      "metadata",
+      "plan"
+    ],
+    "run_id": [
+      "ids",
+      "metadata",
+      "plan"
+    ],
+    "runner": [
+      "metadata",
+      "plan"
+    ],
+    "summary_output": [
+      "metadata"
+    ],
+    "tags": [
+      "metadata"
+    ]
+  },
+  "columns": [
+    "position",
+    "name",
+    "runner",
+    "dataset",
+    "summary_output",
+    "list_only",
+    "run_id",
+    "extra_args",
+    "env",
+    "tags"
+  ],
+  "counts": {
+    "aliases": 8,
+    "columns": 10,
+    "filters_active": false,
+    "presets": 5,
+    "resolved_inputs": 0
+  },
+  "filters": {
+    "mode": "contains",
+    "values": []
+  },
+  "preset_details": {
+    "ids": {
+      "columns": [
+        "name",
+        "run_id"
+      ],
+      "description": "Run names plus their deterministic run_id values.",
+      "full_columns": [
+        "name",
+        "run_id"
+      ]
+    },
+    "metadata": {
+      "columns": [
+        "position",
+        "name",
+        "runner",
+        "dataset",
+        "summary_output",
+        "list_only",
+        "run_id",
+        "extra_args",
+        "env",
+        "tags"
+      ],
+      "description": "Full metadata payload (default selection when unspecified).",
+      "full_columns": [
+        "position",
+        "name",
+        "runner",
+        "dataset",
+        "summary_output",
+        "list_only",
+        "run_id",
+        "extra_args",
+        "env",
+        "tags"
+      ]
+    },
+    "minimal": {
+      "columns": [
+        "name"
+      ],
+      "description": "Only the run names (handy for quick allowlists).",
+      "full_columns": [
+        "name"
+      ]
+    },
+    "names": {
+      "columns": [
+        "name"
+      ],
+      "description": "Alias of minimal; includes just the run names.",
+      "full_columns": [
+        "name"
+      ]
+    },
+    "plan": {
+      "columns": [
+        "position",
+        "name",
+        "runner",
+        "dataset",
+        "run_id"
+      ],
+      "description": "Columns required to recreate the filtered ordering and context.",
+      "full_columns": [
+        "position",
+        "name",
+        "runner",
+        "dataset",
+        "run_id"
+      ]
+    }
+  },
+  "presets": {
+    "ids": [
+      "name",
+      "run_id"
+    ],
+    "metadata": [
+      "position",
+      "name",
+      "runner",
+      "dataset",
+      "summary_output",
+      "list_only",
+      "run_id",
+      "extra_args",
+      "env",
+      "tags"
+    ],
+    "minimal": [
+      "name"
+    ],
+    "names": [
+      "name"
+    ],
+    "plan": [
+      "position",
+      "name",
+      "runner",
+      "dataset",
+      "run_id"
+    ]
+  },
+  "resolved_selections": [],
+  "usage": "Combine presets and explicit columns by repeating --write-selected-columns or using comma lists."
+}

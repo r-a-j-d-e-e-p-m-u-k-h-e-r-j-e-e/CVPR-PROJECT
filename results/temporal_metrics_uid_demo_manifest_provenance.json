@@ -1,0 +1,59 @@
+[
+  {
+    "run_id": "20251110-023513",
+    "manifest": {
+      "path": "/home/rajdeepmukherjee/CLAUDE/CVPR-claude/results/VideoMatting108_subset_uid_demo_manifest.json",
+      "uid": "e643e11eaa444487b63a8bde25c0ba07",
+      "destination": "/home/rajdeepmukherjee/CLAUDE/CVPR-claude/datasets/VideoMatting108_subset_uid_demo",
+      "source": "datasets/benchmark_fast",
+      "entry_count": 1,
+      "hash_files": true,
+      "hash_algorithm": "sha256",
+      "copy_mode": "copy",
+      "max_sequences": 1,
+      "max_frames": 2,
+      "shuffle_sequences": false,
+      "random_frames": false,
+      "even_frames": false,
+      "verified": true,
+      "verified_at": "2025-11-10T02:35:13",
+      "verification_skip_hash": true,
+      "image_dir": "images",
+      "alpha_dir": "alpha",
+      "extensions": ".png,.jpg,.jpeg,.bmp",
+      "created_at": "2025-11-10T07:34:46.250241+00:00",
+      "command": "scripts/create_subset_dataset.py --source datasets/benchmark_fast --dest datasets/VideoMatting108_subset_uid_demo --max-sequences 1 --max-frames 2 --manifest results/VideoMatting108_subset_uid_demo_manifest.json --hash-files",
+      "tool": "create_subset_dataset.py",
+      "hostname": "DESKTOP-SHQABL6",
+      "user": "rajdeepmukherjee",
+      "python_version": "3.12.3",
+      "platform": "Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.39"
+    },
+    "sequences": [
+      {
+        "dataset": "/home/rajdeepmukherjee/CLAUDE/CVPR-claude/datasets/VideoMatting108_subset_uid_demo",
+        "sequence": "ALL"
+      },
+      {
+        "dataset": "/home/rajdeepmukherjee/CLAUDE/CVPR-claude/datasets/VideoMatting108_subset_uid_demo",
+        "sequence": "vid_test_10s"
+      }
+    ],
+    "methods": {
+      "ectss": {
+        "count": 2,
+        "FCD_delta_mean": -0.016246672719717026,
+        "FCD_pct_delta_mean": -24.10855436889372,
+        "HFTE_delta_mean": -5.8697303757071495e-05,
+        "HFTE_pct_delta_mean": -4.919986764397791
+      },
+      "ema": {
+        "count": 2,
+        "FCD_delta_mean": -0.058219132013618946,
+        "FCD_pct_delta_mean": -86.39178825561889,
+        "HFTE_delta_mean": -0.0004086532280780375,
+        "HFTE_pct_delta_mean": -34.25316572790884
+      }
+    }
+  }
+]

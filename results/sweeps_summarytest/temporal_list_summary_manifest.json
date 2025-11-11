@@ -1,0 +1,69 @@
+{
+  "allow_missing_alpha": true,
+  "alpha_dir": "alpha",
+  "available_frames": 50,
+  "backend": "modnet",
+  "benchmark_completed_at": "2025-11-09T20:04:20",
+  "benchmark_started_at": "2025-11-09T20:04:20",
+  "console_report_output": "results/sweeps_summarytest/temporal_list_summary.json.console.txt",
+  "cpu_only": true,
+  "dataset": "datasets/benchmark_minimal",
+  "duration_seconds": 0.003232,
+  "ema_decay": 0.9,
+  "fail_on_skip": false,
+  "fail_on_skip_reasons": [],
+  "fail_on_skip_triggered": false,
+  "fail_on_skip_triggered_reasons": [],
+  "frame_limit": 3,
+  "image_dir": "images",
+  "input_size": [
+    512,
+    512
+  ],
+  "max_frames": 3,
+  "min_frames_required": 2,
+  "mode": "list",
+  "model": "cvpr/models/modnet.onnx",
+  "notes": "",
+  "output_csv": "results/temporal_metrics_FINAL.csv",
+  "requested_sequences": [],
+  "run_id": "20251109-200418",
+  "sample_count": 0,
+  "sample_seed": "",
+  "selectors": {
+    "post_sample_sequence_count": 1,
+    "pre_sample_sequence_count": 1,
+    "selection_mode": "sequence_patterns",
+    "sequence_exclude": null,
+    "sequence_manifest": null,
+    "sequence_names": null,
+    "sequence_patterns": [
+      "vid_test_*"
+    ],
+    "sequence_sample_count_requested": null,
+    "sequence_sample_seed": null
+  },
+  "sequence_count": 1,
+  "sequence_exclude_patterns": [],
+  "sequence_manifest": null,
+  "sequence_patterns": [
+    "vid_test_*"
+  ],
+  "sequences": [
+    {
+      "frame_count": 50,
+      "name": "vid_test_10s",
+      "planned_frames": 3
+    }
+  ],
+  "summary_output": "results/sweeps_summarytest/temporal_list_summary.json",
+  "timestamp": "2025-11-09T20:04:20",
+  "total_frames": 3,
+  "versions": {
+    "numpy": "2.2.6",
+    "onnxruntime": "1.19.2",
+    "opencv": "4.12.0",
+    "python": "3.12.3",
+    "torch": "2.5.1+cu121"
+  }
+}

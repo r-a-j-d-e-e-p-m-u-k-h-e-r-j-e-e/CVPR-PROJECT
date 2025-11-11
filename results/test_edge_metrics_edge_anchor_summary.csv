@@ -1,0 +1,2 @@
+anchor_method,sequences_evaluated,comparable_sequences,improved_sequences,tied_sequences,regressed_sequences,edge_improvement_rate_percent,edge_regression_rate_percent,mean_edge_margin,median_edge_margin,edge_anchor_margin_threshold,edge_vulnerable_sequences,edge_vulnerable_rate_percent,secondary_harmony_required,dataset_label,dataset_root,dataset_fingerprint,dataset_pristine_passed,dataset_pristine_required
+EC-TSS,2,2,2,0,0,100.0,0.0,14.2,14.2,0.5,0,0.0,True,datasets/VideoMatting108,datasets/VideoMatting108,abc123fingerprint,True,True

@@ -1,0 +1,4 @@
+run_id,notes,backend,providers,dataset,frame_limit,ema_decay,sequence,method,FCD_mean,FCD_std,HFTE_mean,HFTE_std,frames,deltas
+providers-col,test,modnet,CPUExecutionProvider,datasets/video_benchmark_generated,1,0.9,ALL,per_frame,nan,nan,nan,nan,0,0
+providers-col,test,modnet,CPUExecutionProvider,datasets/video_benchmark_generated,1,0.9,ALL,ema,nan,nan,nan,nan,0,0
+providers-col,test,modnet,CPUExecutionProvider,datasets/video_benchmark_generated,1,0.9,ALL,ectss,nan,nan,nan,nan,0,0

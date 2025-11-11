@@ -1,0 +1,34 @@
+{
+  "dataset": "datasets/benchmark_minimal",
+  "generated_at": "2025-11-09T19:17:55.470205",
+  "run_id": "20251109-191755",
+  "selectors": {
+    "all_sequences": false,
+    "sequence_manifest": null,
+    "sequence_patterns": null,
+    "sequence_names": [
+      "vid_test_10s"
+    ],
+    "sequence_name": null,
+    "sequence_index": 0,
+    "sequence_exclude": null,
+    "sequence_sample_count_requested": null,
+    "sequence_sample_seed": null,
+    "selection_mode": "sequence_names",
+    "pre_sample_sequence_count": 1,
+    "total_sequences_available": 1,
+    "selected_sequence_count": 1,
+    "selected_total_frames": 50,
+    "planned_total_frames": 3,
+    "excluded_sequences": null
+  },
+  "sequence_manifest": [
+    {
+      "sequence_index": 0,
+      "sequence": "vid_test_10s",
+      "frames": 50,
+      "planned_frames": 3
+    }
+  ],
+  "mode": "benchmark"
+}

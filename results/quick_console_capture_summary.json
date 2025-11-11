@@ -1,0 +1,149 @@
+{
+  "dataset": "datasets/benchmark_minimal",
+  "generated_at": "2025-11-09T19:17:55.470205",
+  "duration_seconds": 12.893954,
+  "processed_fps": 0.2326671864968651,
+  "run_id": "20251109-191755",
+  "notes": "",
+  "mode": "benchmark",
+  "providers": "CPUExecutionProvider",
+  "model": {
+    "type": "modnet",
+    "path": "cvpr/models/modnet.onnx"
+  },
+  "input_size": "512x512",
+  "downsample_ratio": 1.0,
+  "ema_decay": 0.9,
+  "max_frames": 3,
+  "selectors": {
+    "all_sequences": false,
+    "sequence_manifest": null,
+    "sequence_patterns": null,
+    "sequence_names": [
+      "vid_test_10s"
+    ],
+    "sequence_name": null,
+    "sequence_index": 0,
+    "sequence_exclude": null,
+    "sequence_sample_count_requested": null,
+    "sequence_sample_seed": null,
+    "selection_mode": "sequence_names",
+    "pre_sample_sequence_count": 1,
+    "total_sequences_available": 1,
+    "selected_sequence_count": 1,
+    "selected_total_frames": 50,
+    "planned_total_frames": 3,
+    "excluded_sequences": null
+  },
+  "sequence_manifest": [
+    {
+      "sequence_index": 0,
+      "sequence": "vid_test_10s",
+      "frames": 50,
+      "planned_frames": 3
+    }
+  ],
+  "sequence_counts": {
+    "selected": 1,
+    "processed": 1,
+    "planned_frames_total": 3,
+    "processed_frames": 3,
+    "skipped_for_short_length": 0
+  },
+  "sequence_results": [
+    {
+      "sequence": "vid_test_10s",
+      "sequence_index": 0,
+      "processed": true,
+      "processed_frames": 3,
+      "available_frames": 50,
+      "planned_frames": 3,
+      "skip_reason": null,
+      "duration_seconds": 10.258812,
+      "processed_fps": 0.29243152131065464,
+      "metrics": [
+        {
+          "method": "Per-frame",
+          "fcd_mean": 0.04521758761256933,
+          "hfte_mean": 0.001274083275347948,
+          "frame_pairs": 2
+        },
+        {
+          "method": "EMA-0.90",
+          "fcd_mean": 0.008445508079603314,
+          "hfte_mean": 0.0007870010158512741,
+          "frame_pairs": 2
+        },
+        {
+          "method": "EC-TSS",
+          "fcd_mean": 0.03419549576938152,
+          "hfte_mean": 0.0012128332164138556,
+          "frame_pairs": 2
+        }
+      ]
+    }
+  ],
+  "skipped_sequences": [],
+  "skipped_sequence_details": [],
+  "csv_output": "results/quick_console_capture.csv",
+  "metrics": {
+    "Per-frame": {
+      "rows": 1,
+      "frame_pairs_total": 2,
+      "fcd_mean": 0.04521758761256933,
+      "fcd_std": 0.0,
+      "fcd_min": 0.04521758761256933,
+      "fcd_max": 0.04521758761256933,
+      "hfte_mean": 0.001274083275347948,
+      "hfte_std": 0.0,
+      "hfte_min": 0.001274083275347948,
+      "hfte_max": 0.001274083275347948,
+      "weighted_fcd_mean": 0.04521758761256933,
+      "weighted_hfte_mean": 0.001274083275347948
+    },
+    "EMA-0.90": {
+      "rows": 1,
+      "frame_pairs_total": 2,
+      "fcd_mean": 0.008445508079603314,
+      "fcd_std": 0.0,
+      "fcd_min": 0.008445508079603314,
+      "fcd_max": 0.008445508079603314,
+      "hfte_mean": 0.0007870010158512741,
+      "hfte_std": 0.0,
+      "hfte_min": 0.0007870010158512741,
+      "hfte_max": 0.0007870010158512741,
+      "weighted_fcd_mean": 0.008445508079603314,
+      "weighted_hfte_mean": 0.0007870010158512741
+    },
+    "EC-TSS": {
+      "rows": 1,
+      "frame_pairs_total": 2,
+      "fcd_mean": 0.03419549576938152,
+      "fcd_std": 0.0,
+      "fcd_min": 0.03419549576938152,
+      "fcd_max": 0.03419549576938152,
+      "hfte_mean": 0.0012128332164138556,
+      "hfte_std": 0.0,
+      "hfte_min": 0.0012128332164138556,
+      "hfte_max": 0.0012128332164138556,
+      "weighted_fcd_mean": 0.03419549576938152,
+      "weighted_hfte_mean": 0.0012128332164138556
+    }
+  },
+  "console_report_lines": [
+    "Selection manifest written to results/quick_console_capture_manifest.json",
+    "\n=== QUICK TEMPORAL BENCHMARK SETUP ===",
+    "Dataset: datasets/benchmark_minimal (1 sequence(s) selected)",
+    "Model: modnet (cvpr/models/modnet.onnx)",
+    "Providers: CPUExecutionProvider",
+    "Run ID: 20251109-191755",
+    "Metrics: mean Flow-Compensated Delta (FCD) and High-Frequency Temporal Energy (HFTE)",
+    "\n--- Sequence 'vid_test_10s' (index 0, 3 frames) ---",
+    "Processing frames for FCD/HFTE...",
+    "Per-frame   : FCD=0.045218  HFTE=0.001274",
+    "EMA-0.90    : FCD=0.008446  HFTE=0.000787",
+    "EC-TSS      : FCD=0.034195  HFTE=0.001213",
+    "\nProcessed 1 sequence(s).",
+    "\nMetrics written to results/quick_console_capture.csv"
+  ]
+}

@@ -1,0 +1,7 @@
+run_id,notes,backend,providers,dataset,sequence_count,frame_limit,ema_decay,sample_count,sample_seed,min_frames_required,sequence,method,method_label,FCD_mean,FCD_std,HFTE_mean,HFTE_std,frames,deltas
+20251109-173509,,modnet,CPUExecutionProvider,datasets/video_benchmark_gt/vid_sequence,1,150,0.9,0,,2,vid_test_10s,per_frame,Per-Frame,0.02800146890086865,0.020044543453283544,0.0008636145254848713,0.0004484708776673316,100,99
+20251109-173509,,modnet,CPUExecutionProvider,datasets/video_benchmark_gt/vid_sequence,1,150,0.9,0,,2,vid_test_10s,ema,EMA-0.9,0.0067328365538457426,0.0020594397862915455,0.0001210483879373042,0.00014018604710378137,100,99
+20251109-173509,,modnet,CPUExecutionProvider,datasets/video_benchmark_gt/vid_sequence,1,150,0.9,0,,2,vid_test_10s,ectss,EC-TSS,0.020603795851006954,0.012415055882079239,0.001370992497399901,0.0005656573593541479,100,99
+20251109-173509,,modnet,CPUExecutionProvider,datasets/video_benchmark_gt/vid_sequence,1,150,0.9,0,,2,ALL,ectss,EC-TSS,0.020603795851006954,0.012415055882079239,0.001370992497399901,0.0005656573593541479,100,99
+20251109-173509,,modnet,CPUExecutionProvider,datasets/video_benchmark_gt/vid_sequence,1,150,0.9,0,,2,ALL,ema,EMA-0.9,0.0067328365538457426,0.0020594397862915455,0.0001210483879373042,0.00014018604710378137,100,99
+20251109-173509,,modnet,CPUExecutionProvider,datasets/video_benchmark_gt/vid_sequence,1,150,0.9,0,,2,ALL,per_frame,Per-Frame,0.02800146890086865,0.020044543453283544,0.0008636145254848713,0.0004484708776673316,100,99

@@ -1,0 +1,3 @@
+sequence,anchor_method,anchor_edge_gain,best_competitor_method,best_competitor_edge_gain,edge_anchor_margin,anchor_flow_compensated_delta,best_competitor_flow_compensated_delta,flow_compensated_delta_delta,anchor_high_frequency_temporal_energy,best_competitor_high_frequency_temporal_energy,high_frequency_temporal_energy_delta,dataset_label,dataset_root,dataset_fingerprint
+seq1,EC-TSS,18.5,EMA,5.3,13.2,0.3,0.2,-0.09999999999999998,0.6,0.5,-0.09999999999999998,datasets/VideoMatting108,datasets/VideoMatting108,abc123fingerprint
+seq2,EC-TSS,20.1,EMA,4.9,15.200000000000001,0.35,0.25,-0.09999999999999998,0.62,0.55,-0.06999999999999995,datasets/VideoMatting108,datasets/VideoMatting108,abc123fingerprint

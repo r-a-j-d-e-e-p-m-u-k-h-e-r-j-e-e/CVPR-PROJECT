@@ -1,0 +1,86 @@
+{
+  "dataset": "datasets/benchmark_minimal",
+  "generated_at": "2025-11-09T18:37:33.198458",
+  "duration_seconds": 13.295254,
+  "processed_fps": 0.22564442920759542,
+  "run_id": "20251109-183733",
+  "notes": "planned frames + fps",
+  "providers": "CPUExecutionProvider",
+  "model": {
+    "type": "modnet",
+    "path": "cvpr/models/modnet.onnx"
+  },
+  "input_size": "512x512",
+  "downsample_ratio": 1.0,
+  "ema_decay": 0.9,
+  "max_frames": 3,
+  "selectors": {
+    "all_sequences": false,
+    "sequence_manifest": null,
+    "sequence_patterns": null,
+    "sequence_names": [
+      "vid_test_10s"
+    ],
+    "sequence_name": null,
+    "sequence_index": 0,
+    "sequence_exclude": null,
+    "selection_mode": "sequence_names",
+    "total_sequences_available": 1,
+    "selected_sequence_count": 1,
+    "selected_total_frames": 50,
+    "planned_total_frames": 3,
+    "excluded_sequences": null
+  },
+  "sequence_manifest": [
+    {
+      "sequence_index": 0,
+      "sequence": "vid_test_10s",
+      "frames": 50,
+      "planned_frames": 3
+    }
+  ],
+  "sequence_counts": {
+    "selected": 1,
+    "processed": 1,
+    "planned_frames_total": 3,
+    "processed_frames": 3,
+    "skipped_for_short_length": 0
+  },
+  "skipped_sequences": [],
+  "csv_output": "results/quick_benchmark_latest.csv",
+  "metrics": {
+    "Per-frame": {
+      "rows": 1,
+      "fcd_mean": 0.04521758761256933,
+      "fcd_std": 0.0,
+      "fcd_min": 0.04521758761256933,
+      "fcd_max": 0.04521758761256933,
+      "hfte_mean": 0.001274083275347948,
+      "hfte_std": 0.0,
+      "hfte_min": 0.001274083275347948,
+      "hfte_max": 0.001274083275347948
+    },
+    "EMA-0.90": {
+      "rows": 1,
+      "fcd_mean": 0.008445508079603314,
+      "fcd_std": 0.0,
+      "fcd_min": 0.008445508079603314,
+      "fcd_max": 0.008445508079603314,
+      "hfte_mean": 0.0007870010158512741,
+      "hfte_std": 0.0,
+      "hfte_min": 0.0007870010158512741,
+      "hfte_max": 0.0007870010158512741
+    },
+    "EC-TSS": {
+      "rows": 1,
+      "fcd_mean": 0.03419549576938152,
+      "fcd_std": 0.0,
+      "fcd_min": 0.03419549576938152,
+      "fcd_max": 0.03419549576938152,
+      "hfte_mean": 0.0012128332164138556,
+      "hfte_std": 0.0,
+      "hfte_min": 0.0012128332164138556,
+      "hfte_max": 0.0012128332164138556
+    }
+  }
+}

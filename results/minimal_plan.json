@@ -1,0 +1,55 @@
+{
+  "generated_at": "2025-11-10T01:53:58.233045+00:00",
+  "spec": "cvpr/scripts/specs/minimal_sweeps.json",
+  "count": 2,
+  "runs": [
+    {
+      "name": "quick_list",
+      "runner": "quick",
+      "dataset": "datasets/benchmark_minimal",
+      "summary_output": "results/sweeps/previews/quick_list_preview.json",
+      "list_only": true,
+      "extra_args": [
+        "--cpu-only",
+        "--sequence-patterns",
+        "vid_test_*",
+        "--sequence-sample-count",
+        "1",
+        "--sequence-sample-seed",
+        "1"
+      ],
+      "run_id": null,
+      "tags": [
+        "smoke",
+        "cpu",
+        "quick",
+        "preview"
+      ],
+      "env": {
+        "SWEEP_EXAMPLE_VAR": "quick_list"
+      }
+    },
+    {
+      "name": "temporal_list",
+      "runner": "temporal",
+      "dataset": "datasets/benchmark_minimal",
+      "summary_output": "results/sweeps/temporal_list_summary.json",
+      "list_only": true,
+      "extra_args": [
+        "--cpu-only",
+        "--sequence-patterns",
+        "vid_test_*",
+        "--max-frames",
+        "3",
+        "--allow-missing-alpha"
+      ],
+      "run_id": null,
+      "tags": [
+        "smoke",
+        "cpu",
+        "temporal"
+      ],
+      "env": null
+    }
+  ]
+}

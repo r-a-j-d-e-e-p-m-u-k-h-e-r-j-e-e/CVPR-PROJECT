@@ -1,0 +1,4 @@
+Discovered sequences:
+- vid_test_10s (50 frames, planned 3 frames)
+Total sequences: 1
+Total planned frames: 3 frames (available 50 frames)

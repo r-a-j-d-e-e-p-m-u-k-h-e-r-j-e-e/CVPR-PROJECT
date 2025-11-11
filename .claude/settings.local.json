@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(/home/rajdeepmukherjee/CLAUDE/CVPR-claude/env/bin/python3:*)",
+      "Bash(nvidia-smi:*)",
+      "Bash(/home/rajdeepmukherjee/CLAUDE/CVPR-claude/env/bin/pip install:*)",
+      "Bash(bash scripts/download_models.sh:*)",
+      "Bash(python3:*)",
+      "Bash(xargs:*)",
+      "Bash(claude --version:*)",
+      "Bash(claude exec --help:*)",
+      "WebSearch"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

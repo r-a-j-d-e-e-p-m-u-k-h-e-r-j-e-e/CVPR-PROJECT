@@ -1,0 +1,44 @@
+{
+  "generated_at": "2025-11-10T01:01:19.612652+00:00",
+  "spec": "cvpr/scripts/specs/minimal_sweeps.json",
+  "runs": [
+    {
+      "name": "quick_list",
+      "runner": "quick",
+      "dataset": "datasets/benchmark_minimal",
+      "list_only": true,
+      "summary_output": "results/sweeps/quick_list_summary.json",
+      "run_id": null,
+      "env": {
+        "SWEEP_EXAMPLE_VAR": "quick_list"
+      },
+      "status": "skipped_existing",
+      "command": null,
+      "returncode": null,
+      "error": null,
+      "skip_reason": "found existing summary at results/sweeps/quick_list_summary.json",
+      "artifacts": null,
+      "started_at": "2025-11-10T01:01:19.612553+00:00",
+      "completed_at": "2025-11-10T01:01:19.612553+00:00",
+      "duration_seconds": 0.0
+    },
+    {
+      "name": "temporal_list",
+      "runner": "temporal",
+      "dataset": "datasets/benchmark_minimal",
+      "list_only": true,
+      "summary_output": "results/sweeps/temporal_list_summary.json",
+      "run_id": null,
+      "env": null,
+      "status": "skipped_existing",
+      "command": null,
+      "returncode": null,
+      "error": null,
+      "skip_reason": "found existing summary at results/sweeps/temporal_list_summary.json",
+      "artifacts": null,
+      "started_at": "2025-11-10T01:01:19.612639+00:00",
+      "completed_at": "2025-11-10T01:01:19.612639+00:00",
+      "duration_seconds": 0.0
+    }
+  ]
+}

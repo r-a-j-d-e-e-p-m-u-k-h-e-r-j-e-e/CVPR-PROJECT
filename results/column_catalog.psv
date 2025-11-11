@@ -1,0 +1,24 @@
+summary|generated_at|2025-11-10T04:41:55.664597+00:00
+summary|output|results/column_catalog.psv
+summary|compressed|false
+summary|format|csv
+summary|delimiter|pipe
+summary|columns|10
+summary|presets|5
+summary|aliases|8
+summary|coverage_descriptions_percent|100.00
+summary|coverage_presets_percent|100.00
+summary|coverage_aliases_percent|60.00
+summary|filters|none
+
+column|description|presets|aliases|has_description|has_presets|has_aliases
+position|1-based order of the run after filtering.|metadata, plan||yes|yes|no
+name|Run name defined in the spec.|ids, metadata, minimal, names, plan||yes|yes|no
+runner|Harness used for the run (quick/temporal).|metadata, plan||yes|yes|no
+dataset|Resolved dataset path or identifier.|metadata, plan||yes|yes|no
+summary_output|Summary artifact path if provided.|metadata|summary, summary-output|yes|yes|yes
+list_only|Flag indicating preview/list_only runs.|metadata|list-only|yes|yes|yes
+run_id|Deterministic identifier passed to harnesses.|ids, metadata, plan|run-id|yes|yes|yes
+extra_args|Additional CLI args (serialized as a single string).|metadata|extra-args|yes|yes|yes
+env|Environment overrides emitted as KEY=VALUE pairs.|metadata|env-vars, environment|yes|yes|yes
+tags|Attached tag list for the run.|metadata|tag|yes|yes|yes

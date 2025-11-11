@@ -1,0 +1,8 @@
+[sweeps] --write-selected-columns supports the following columns:
+          env: Environment overrides emitted as KEY=VALUE pairs. [presets: metadata]
+[sweeps] Aliases (map to canonical columns):
+          env-vars -> env
+          environment -> env
+[sweeps] Presets:
+          metadata: env -- Full metadata payload (default selection when unspecified).
+[sweeps] Combine presets and explicit columns by repeating --write-selected-columns or using comma lists.

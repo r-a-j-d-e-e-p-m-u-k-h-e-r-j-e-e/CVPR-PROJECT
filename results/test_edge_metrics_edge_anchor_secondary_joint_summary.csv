@@ -1,0 +1,2 @@
+metric_set,tolerance,metrics_available,sequences_evaluated,joint_dominance_sequences,joint_safe_sequences,joint_breach_sequences,joint_dominance_rate_percent,joint_safe_rate_percent,joint_breach_rate_percent,dataset_label,dataset_root,dataset_fingerprint,dataset_pristine_passed,dataset_pristine_required
+all_detected_secondary,0.05,"FCD,HFTE",2,2,2,0,100.0,100.0,0.0,datasets/VideoMatting108,datasets/VideoMatting108,abc123fingerprint,True,True

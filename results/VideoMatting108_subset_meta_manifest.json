@@ -1,0 +1,80 @@
+{
+  "source": "datasets/benchmark_fast",
+  "destination": "datasets/VideoMatting108_subset_meta",
+  "image_dir": "images",
+  "alpha_dir": "alpha",
+  "extensions": [
+    ".png",
+    ".jpg",
+    ".jpeg",
+    ".bmp"
+  ],
+  "max_sequences": 1,
+  "max_frames": 2,
+  "shuffle_sequences": false,
+  "random_frames": false,
+  "even_frames": false,
+  "seed": null,
+  "copy_mode": "copy",
+  "hash_files": true,
+  "hash_algorithm": "sha256",
+  "metadata": {
+    "tool": "create_subset_dataset.py",
+    "created_at": "2025-11-10T07:29:40.432833+00:00",
+    "command": "scripts/create_subset_dataset.py --source datasets/benchmark_fast --dest datasets/VideoMatting108_subset_meta --max-sequences 1 --max-frames 2 --manifest results/VideoMatting108_subset_meta_manifest.json --hash-files",
+    "hostname": "DESKTOP-SHQABL6",
+    "python_version": "3.12.3",
+    "platform": "Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "user": "rajdeepmukherjee"
+  },
+  "entries": [
+    {
+      "sequence": "vid_test_10s",
+      "frames": 2,
+      "source": "datasets/benchmark_fast/vid_test_10s",
+      "destination": "datasets/VideoMatting108_subset_meta/vid_test_10s",
+      "frame_sampling": "head",
+      "images": [
+        "vid_test_10s/images/000000.png",
+        "vid_test_10s/images/000001.png"
+      ],
+      "alphas": [
+        "vid_test_10s/alpha/000000.png",
+        "vid_test_10s/alpha/000001.png"
+      ],
+      "frame_indices": [
+        0,
+        1
+      ],
+      "copy_mode": "copy",
+      "image_records": [
+        {
+          "path": "vid_test_10s/images/000000.png",
+          "hash": "f46bde4ed694758a0679fdb3dae169fb8b2a7ea0d589de667d76749a3b986624",
+          "hash_algorithm": "sha256",
+          "source": "datasets/benchmark_fast/vid_test_10s/images/000000.png"
+        },
+        {
+          "path": "vid_test_10s/images/000001.png",
+          "hash": "52c7157d9548099c42aa1f0fe312c37391c6377b837f819b91237de3fa4e278c",
+          "hash_algorithm": "sha256",
+          "source": "datasets/benchmark_fast/vid_test_10s/images/000001.png"
+        }
+      ],
+      "alpha_records": [
+        {
+          "path": "vid_test_10s/alpha/000000.png",
+          "hash": "181f704a589a557b1f705928547e0c1a6584fbbc67cd5f97d5cd5c5eabf854e8",
+          "hash_algorithm": "sha256",
+          "source": "datasets/benchmark_fast/vid_test_10s/alpha/000000.png"
+        },
+        {
+          "path": "vid_test_10s/alpha/000001.png",
+          "hash": "ed95f18e63257e12e744f228aeafd912b362797210897953a08e10b66f7e38f6",
+          "hash_algorithm": "sha256",
+          "source": "datasets/benchmark_fast/vid_test_10s/alpha/000001.png"
+        }
+      ]
+    }
+  ]
+}

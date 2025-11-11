@@ -1,0 +1,16 @@
+{
+  "generated_at": "2024-04-02T12:00:00",
+  "dataset": "datasets/VideoMatting108",
+  "dataset_validation": {
+    "dataset_root": "datasets/VideoMatting108",
+    "dataset_fingerprint": "abc123fingerprint",
+    "sequences_scanned": 2,
+    "sequences_valid": 1,
+    "sequences_invalid": 1
+  },
+  "dataset_validation_extensions": [".png"],
+  "dataset_validation_json": "results/test_edge_metrics_dataset_check_invalid.json",
+  "dataset_validation_skipped": false,
+  "benchmark_started_at": "2024-04-02T11:55:00",
+  "benchmark_completed_at": "2024-04-02T12:05:00"
+}

@@ -1,0 +1,18 @@
+{
+  "/home/rajdeepmukherjee/CLAUDE/CVPR-claude/datasets/VideoMatting108_subset_hash": {
+    "ectss": {
+      "count": 2,
+      "FCD_delta_mean": -0.016246672719717026,
+      "FCD_pct_delta_mean": -24.10855436889372,
+      "HFTE_delta_mean": -5.8697303757071495e-05,
+      "HFTE_pct_delta_mean": -4.919986764397791
+    },
+    "ema": {
+      "count": 2,
+      "FCD_delta_mean": -0.058219132013618946,
+      "FCD_pct_delta_mean": -86.39178825561889,
+      "HFTE_delta_mean": -0.0004086532280780375,
+      "HFTE_pct_delta_mean": -34.25316572790884
+    }
+  }
+}

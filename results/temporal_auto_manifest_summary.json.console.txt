@@ -1,0 +1,46 @@
+Auto console report output: results/temporal_auto_manifest_summary.json.console.txt
+=== BENCHMARK SUMMARY ===
+Run ID: 20251109-193741
+Dataset: datasets/benchmark_minimal
+Model: modnet (cvpr/models/modnet.onnx)
+Providers: CPUExecutionProvider
+Sequences processed: 1/1 (skipped 0; skip rate: 0.0%)
+Processed-sequence coverage: 100.0% of requested sequences
+Frames processed: 3/3 planned (frame limit: 3, min frames: 2)
+Processed-frame coverage: 100.0% of planned frames executed
+Processed-available coverage: 6.0% of available frames executed
+Frames skipped (below thresholds): 0 (0.0% of planned frames)
+Benchmark started at: 2025-11-09T19:37:41
+
+=== AGGREGATE RESULTS ===
+
+EC-TSS      :
+  FCD:  0.034195 ± 0.016947  (lower is better)
+  HFTE: 0.001213 ± 0.000078  (lower is better)
+
+EMA-0.9     :
+  FCD:  0.008446 ± 0.000725  (lower is better)
+  HFTE: 0.000787 ± 0.000003  (lower is better)
+
+Per-Frame   :
+  FCD:  0.045218 ± 0.022172  (lower is better)
+  HFTE: 0.001274 ± 0.000081  (lower is better)
+
+Per-method extremes (FCD/HFTE):
+EC-TSS:
+  Lowest FCD:  vid_test_10s (0.034195)
+  Highest FCD: vid_test_10s (0.034195)
+  Lowest HFTE: vid_test_10s (0.001213)
+  Highest HFTE: vid_test_10s (0.001213)
+EMA-0.9:
+  Lowest FCD:  vid_test_10s (0.008446)
+  Highest FCD: vid_test_10s (0.008446)
+  Lowest HFTE: vid_test_10s (0.000787)
+  Highest HFTE: vid_test_10s (0.000787)
+Per-Frame:
+  Lowest FCD:  vid_test_10s (0.045218)
+  Highest FCD: vid_test_10s (0.045218)
+  Lowest HFTE: vid_test_10s (0.001274)
+  Highest HFTE: vid_test_10s (0.001274)
+
+Processed 3 frames in 16.69s (0.18 FPS).

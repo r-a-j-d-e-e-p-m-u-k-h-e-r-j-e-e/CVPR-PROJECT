@@ -1,0 +1,24 @@
+{
+  "source": "datasets/benchmark_fast",
+  "destination": "datasets/VideoMatting108_subset_manifest",
+  "max_sequences": 1,
+  "max_frames": 3,
+  "entries": [
+    {
+      "sequence": "vid_test_10s",
+      "frames": 3,
+      "source": "datasets/benchmark_fast/vid_test_10s",
+      "destination": "datasets/VideoMatting108_subset_manifest/vid_test_10s",
+      "images": [
+        "vid_test_10s/images/000000.png",
+        "vid_test_10s/images/000001.png",
+        "vid_test_10s/images/000002.png"
+      ],
+      "alphas": [
+        "vid_test_10s/alpha/000000.png",
+        "vid_test_10s/alpha/000001.png",
+        "vid_test_10s/alpha/000002.png"
+      ]
+    }
+  ]
+}

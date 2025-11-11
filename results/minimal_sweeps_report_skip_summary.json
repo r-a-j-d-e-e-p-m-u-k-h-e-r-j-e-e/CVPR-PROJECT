@@ -1,0 +1,100 @@
+{
+  "generated_at": "2025-11-10T01:44:07.217480+00:00",
+  "spec": "cvpr/scripts/specs/minimal_sweeps.json",
+  "runs": [
+    {
+      "name": "quick_list",
+      "runner": "quick",
+      "dataset": "datasets/benchmark_minimal",
+      "list_only": true,
+      "tags": [
+        "smoke",
+        "cpu",
+        "quick",
+        "preview"
+      ],
+      "summary_output": "results/sweeps/previews/quick_list_preview.json",
+      "run_id": null,
+      "env": {
+        "SWEEP_EXAMPLE_VAR": "quick_list"
+      },
+      "status": "dry_run",
+      "command": null,
+      "returncode": null,
+      "error": null,
+      "skip_reason": "dry run (no harness execution requested)",
+      "artifacts": null,
+      "started_at": "2025-11-10T01:44:07.217241+00:00",
+      "completed_at": "2025-11-10T01:44:07.217241+00:00",
+      "duration_seconds": 0.0
+    },
+    {
+      "name": "temporal_list",
+      "runner": "temporal",
+      "dataset": "datasets/benchmark_minimal",
+      "list_only": true,
+      "tags": [
+        "smoke",
+        "cpu",
+        "temporal"
+      ],
+      "summary_output": "results/sweeps/temporal_list_summary.json",
+      "run_id": null,
+      "env": null,
+      "status": "dry_run",
+      "command": null,
+      "returncode": null,
+      "error": null,
+      "skip_reason": "dry run (no harness execution requested)",
+      "artifacts": null,
+      "started_at": "2025-11-10T01:44:07.217313+00:00",
+      "completed_at": "2025-11-10T01:44:07.217313+00:00",
+      "duration_seconds": 0.0
+    }
+  ],
+  "options": {
+    "spec": "cvpr/scripts/specs/minimal_sweeps.json",
+    "dataset_override": null,
+    "summary_dir_override": null,
+    "summary_suffix_override": null,
+    "python_executable": null,
+    "skip_existing": false,
+    "dry_run": true,
+    "max_runs": null,
+    "fail_fast": false,
+    "only": [],
+    "exclude_runs": [],
+    "include_tags": [],
+    "exclude_tags": [],
+    "require_tags": [],
+    "allowed_runners": [],
+    "name_patterns": [],
+    "exclude_name_patterns": [],
+    "extra_args_override": [],
+    "start_from": null,
+    "shuffle_seed": null
+  },
+  "summary": {
+    "total_runs": 2,
+    "status_counts": {
+      "dry_run": 2
+    },
+    "runner_counts": {
+      "quick": 1,
+      "temporal": 1
+    },
+    "tag_counts": {
+      "smoke": 2,
+      "cpu": 2,
+      "quick": 1,
+      "preview": 1,
+      "temporal": 1
+    },
+    "total_duration_seconds": 0,
+    "longest_run_seconds": null,
+    "longest_run": null,
+    "skip_reason_counts": {
+      "dry run (no harness execution requested)": 2
+    }
+  }
+}

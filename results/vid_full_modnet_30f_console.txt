@@ -1,0 +1,26 @@
+
+=== QUICK TEMPORAL BENCHMARK SETUP ===
+Dataset: datasets/video_benchmark (1 sequence(s) selected)
+Model: modnet (cvpr/models/modnet.onnx)
+Providers: CUDAExecutionProvider, CPUExecutionProvider
+Run ID: vid_modnet_30
+Notes: vid.mp4 modnet 30frames
+Metrics: mean Flow-Compensated Delta (FCD) and High-Frequency Temporal Energy (HFTE)
+
+--- Sequence 'vid_full_150frames' (index 0, 30 frames) ---
+Processing frames for FCD/HFTE...
+Per-frame   : FCD=0.022567 (p95=0.056517, burst=2.50, calm=0.48, calm_run=4, calm_mean=2.00)  HFTE=0.001103 (p95=0.001606, burst=1.46, calm=1.00, calm_run=29, calm_mean=29.00)  EOJ=0.014444 (p95=0.029056, burst=2.01)  PHASE=0.001107 (p95=0.001721, burst=1.55) | Hair-edge: FCD=0.119878  HFTE=0.077905  EOJ=0.002366  PHASE=0.111618 (FCD_p95=0.189846, FCD_burst=1.58, FCD_ratio=5.31, FCD_calm=0.14, FCD_calm_run=1, FCD_calm_mean=1.00, HFTE_p95=0.135322, HFTE_burst=1.74, HFTE_ratio=70.65, HFTE_calm=0.07, HFTE_calm_run=1, HFTE_calm_mean=1.00, EOJ=0.002366, EOJ_p95=0.004697, EOJ_burst=1.99, EOJ_ratio=0.16, PHASE=0.111618, PHASE_p95=0.179038, PHASE_burst=1.60, PHASE_ratio=100.81) | Boundary-edge: FCD=0.115897  HFTE=0.057596  EOJ=0.004352  PHASE=0.060688 (FCD_p95=0.182034, FCD_burst=1.57, FCD_ratio=5.14, FCD_calm=0.14, FCD_calm_run=1, FCD_calm_mean=1.00, HFTE_p95=0.098746, HFTE_burst=1.71, HFTE_ratio=52.23, HFTE_calm=0.07, HFTE_calm_run=1, HFTE_calm_mean=1.00, EOJ=0.004352, EOJ_p95=0.010106, EOJ_burst=2.32, EOJ_ratio=0.30, PHASE=0.060688, PHASE_p95=0.093807, PHASE_burst=1.55, PHASE_ratio=54.81)
+EMA-0.90    : FCD=0.006074 (p95=0.009673, burst=1.59, calm=1.00, calm_run=29, calm_mean=29.00)  HFTE=0.000216 (p95=0.000728, burst=3.37, calm=1.00, calm_run=29, calm_mean=29.00)  EOJ=0.003301 (p95=0.007822, burst=2.37)  PHASE=0.001683 (p95=0.002359, burst=1.40) | Hair-edge: FCD=0.061137  HFTE=0.016508  EOJ=0.000763  PHASE=0.098583 (FCD_p95=0.089765, FCD_burst=1.47, FCD_ratio=10.07, FCD_calm=0.03, FCD_calm_run=1, FCD_calm_mean=1.00, HFTE_p95=0.049649, HFTE_burst=3.01, HFTE_ratio=76.39, HFTE_calm=0.17, HFTE_calm_run=1, HFTE_calm_mean=1.00, EOJ=0.000763, EOJ_p95=0.001639, EOJ_burst=2.15, EOJ_ratio=0.23, PHASE=0.098583, PHASE_p95=0.147392, PHASE_burst=1.50, PHASE_ratio=58.58) | Boundary-edge: FCD=0.047355  HFTE=0.010364  EOJ=0.001185  PHASE=0.062429 (FCD_p95=0.065719, FCD_burst=1.39, FCD_ratio=7.80, FCD_calm=0.03, FCD_calm_run=1, FCD_calm_mean=1.00, HFTE_p95=0.029095, HFTE_burst=2.81, HFTE_ratio=47.96, HFTE_calm=0.17, HFTE_calm_run=1, HFTE_calm_mean=1.00, EOJ=0.001185, EOJ_p95=0.002453, EOJ_burst=2.07, EOJ_ratio=0.36, PHASE=0.062429, PHASE_p95=0.091504, PHASE_burst=1.47, PHASE_ratio=37.10)
+EC-TSS      : FCD=0.017266 (p95=0.040096, burst=2.32, calm=0.72, calm_run=15, calm_mean=5.25)  HFTE=0.001621 (p95=0.002316, burst=1.43, calm=1.00, calm_run=29, calm_mean=29.00)  EOJ=0.029536 (p95=0.046716, burst=1.58)  PHASE=0.001624 (p95=0.002155, burst=1.33) | Hair-edge: FCD=0.093193  HFTE=0.110167  EOJ=0.003589  PHASE=0.130238 (FCD_p95=0.137473, FCD_burst=1.48, FCD_ratio=5.40, FCD_calm=0.07, FCD_calm_run=1, FCD_calm_mean=1.00, HFTE_p95=0.202886, HFTE_burst=1.84, HFTE_ratio=67.98, HFTE_calm=0.00, EOJ=0.003589, EOJ_p95=0.006150, EOJ_burst=1.71, EOJ_ratio=0.12, PHASE=0.130238, PHASE_p95=0.180828, PHASE_burst=1.39, PHASE_ratio=80.17) | Boundary-edge: FCD=0.083532  HFTE=0.054697  EOJ=0.005348  PHASE=0.074714 (FCD_p95=0.127050, FCD_burst=1.52, FCD_ratio=4.84, FCD_calm=0.07, FCD_calm_run=1, FCD_calm_mean=1.00, HFTE_p95=0.078291, HFTE_burst=1.43, HFTE_ratio=33.75, HFTE_calm=0.00, EOJ=0.005348, EOJ_p95=0.010755, EOJ_burst=2.01, EOJ_ratio=0.18, PHASE=0.074714, PHASE_p95=0.122383, PHASE_burst=1.64, PHASE_ratio=45.99)
+Exposure drift (LAB L-channel, flow-compensated): Global mean=0.011424, p95=0.017713, burst=1.55 | Hair mean=0.092630, p95=0.142848, burst=1.54 | Boundary mean=0.075171, p95=0.111690, burst=1.49
+Exposure calm streaks: Global ratio=0.72, longest=9, mean_streak=5.25 | Hair ratio=0.14, longest=1, mean_streak=1.00 | Boundary ratio=0.14, longest=1, mean_streak=1.00
+Chroma drift (LAB a/b channels, flow-compensated): Global mean=0.004341, p95=0.006561, burst=1.51 | Hair mean=0.012518, p95=0.020749, burst=1.66 | Boundary mean=0.012107, p95=0.018649, burst=1.54
+Chroma calm streaks: Global ratio=1.00, longest=29, mean_streak=29.00 | Hair ratio=0.90, longest=17, mean_streak=13.00 | Boundary ratio=0.97, longest=17, mean_streak=14.00
+Luma↔Chroma drift correlation: Global=0.987 | Hair=0.918 | Boundary=0.957
+
+Processed 1 sequence(s).
+
+Metrics written to results/vid_full_modnet_30f.csv
+
+Summary written to results/vid_full_modnet_30f_summary.json
+Per-frame metrics written to results/vid_full_modnet_30f_pairs.json

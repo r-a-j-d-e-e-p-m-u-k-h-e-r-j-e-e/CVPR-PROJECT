@@ -1,0 +1,7 @@
+run_id,notes,backend,providers,dataset,sequence_count,frame_limit,ema_decay,sample_count,sample_seed,min_frames_required,sequence,method,method_label,FCD_mean,FCD_std,HFTE_mean,HFTE_std,frames,deltas
+20251109-182840,pattern summary,modnet,CPUExecutionProvider,datasets/benchmark_minimal,1,2,0.9,0,,2,vid_test_10s,per_frame,Per-Frame,0.06738965958356857,0.0,0.0011930378386750817,0.0,2,1
+20251109-182840,pattern summary,modnet,CPUExecutionProvider,datasets/benchmark_minimal,1,2,0.9,0,,2,vid_test_10s,ema,EMA-0.9,0.009170527569949627,0.0,0.0007843846105970442,0.0,2,1
+20251109-182840,pattern summary,modnet,CPUExecutionProvider,datasets/benchmark_minimal,1,2,0.9,0,,2,vid_test_10s,ectss,EC-TSS,0.05114298686385155,0.0,0.0011343405349180102,0.0,2,1
+20251109-182840,pattern summary,modnet,CPUExecutionProvider,datasets/benchmark_minimal,1,2,0.9,0,,2,ALL,ectss,EC-TSS,0.05114298686385155,0.0,0.0011343405349180102,0.0,2,1
+20251109-182840,pattern summary,modnet,CPUExecutionProvider,datasets/benchmark_minimal,1,2,0.9,0,,2,ALL,ema,EMA-0.9,0.009170527569949627,0.0,0.0007843846105970442,0.0,2,1
+20251109-182840,pattern summary,modnet,CPUExecutionProvider,datasets/benchmark_minimal,1,2,0.9,0,,2,ALL,per_frame,Per-Frame,0.06738965958356857,0.0,0.0011930378386750817,0.0,2,1

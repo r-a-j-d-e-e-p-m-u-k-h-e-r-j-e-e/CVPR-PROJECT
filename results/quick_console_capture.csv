@@ -1,0 +1,4 @@
+run_id,notes,dataset,sequence,sequence_index,frames,frame_pairs,model_type,model_path,providers,input_size,downsample_ratio,method,ema_decay,fcd,hfte
+20251109-191755,,datasets/benchmark_minimal,vid_test_10s,0,3,2,modnet,cvpr/models/modnet.onnx,CPUExecutionProvider,512x512,1.0,Per-frame,,0.04521758761256933,0.001274083275347948
+20251109-191755,,datasets/benchmark_minimal,vid_test_10s,0,3,2,modnet,cvpr/models/modnet.onnx,CPUExecutionProvider,512x512,1.0,EMA-0.90,0.9,0.008445508079603314,0.0007870010158512741
+20251109-191755,,datasets/benchmark_minimal,vid_test_10s,0,3,2,modnet,cvpr/models/modnet.onnx,CPUExecutionProvider,512x512,1.0,EC-TSS,,0.03419549576938152,0.0012128332164138556

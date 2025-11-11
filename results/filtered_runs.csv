@@ -1,0 +1,3 @@
+name,runner,dataset,summary_output,list_only,tags
+quick_list,quick,datasets/benchmark_minimal,results/sweeps/previews/quick_list_preview.json,True,smoke;cpu;quick;preview
+temporal_list,temporal,datasets/benchmark_minimal,results/sweeps/temporal_list_summary.json,True,smoke;cpu;temporal

@@ -1,0 +1,10 @@
+run_id,notes,backend,providers,dataset,sequence_count,frame_limit,ema_decay,sample_count,sample_seed,min_frames_required,sequence,method,method_label,FCD_mean,FCD_std,HFTE_mean,HFTE_std,frames,deltas
+20251109-170801,,modnet,CPUExecutionProvider,datasets/video_benchmark_generated,2,50,0.9,0,,2,desk_demo,per_frame,Per-Frame,0.01694730615922801,0.015848761364165524,0.0008541095575848737,0.0005302092494729958,50,49
+20251109-170801,,modnet,CPUExecutionProvider,datasets/video_benchmark_generated,2,50,0.9,0,,2,desk_demo,ema,EMA-0.9,0.004937233486478882,0.0020412524684411816,0.0001605450893201086,0.00017997319386923576,50,49
+20251109-170801,,modnet,CPUExecutionProvider,datasets/video_benchmark_generated,2,50,0.9,0,,2,desk_demo,ectss,EC-TSS,0.01403679522894779,0.010601642636445667,0.0012809138600144308,0.0005207507014115489,50,49
+20251109-170801,,modnet,CPUExecutionProvider,datasets/video_benchmark_generated,2,50,0.9,0,,2,vid,per_frame,Per-Frame,0.01694730615922801,0.015848761364165524,0.0008541095575848737,0.0005302092494729958,50,49
+20251109-170801,,modnet,CPUExecutionProvider,datasets/video_benchmark_generated,2,50,0.9,0,,2,vid,ema,EMA-0.9,0.004937233486478882,0.0020412524684411816,0.0001605450893201086,0.00017997319386923576,50,49
+20251109-170801,,modnet,CPUExecutionProvider,datasets/video_benchmark_generated,2,50,0.9,0,,2,vid,ectss,EC-TSS,0.01403679522894779,0.010601642636445667,0.0012809138600144308,0.0005207507014115489,50,49
+20251109-170801,,modnet,CPUExecutionProvider,datasets/video_benchmark_generated,2,50,0.9,0,,2,ALL,ectss,EC-TSS,0.01403679522894779,0.010601642636445667,0.0012809138600144308,0.0005207507014115489,100,98
+20251109-170801,,modnet,CPUExecutionProvider,datasets/video_benchmark_generated,2,50,0.9,0,,2,ALL,ema,EMA-0.9,0.004937233486478882,0.0020412524684411816,0.0001605450893201086,0.00017997319386923576,100,98
+20251109-170801,,modnet,CPUExecutionProvider,datasets/video_benchmark_generated,2,50,0.9,0,,2,ALL,per_frame,Per-Frame,0.01694730615922801,0.015848761364165524,0.0008541095575848737,0.0005302092494729958,100,98

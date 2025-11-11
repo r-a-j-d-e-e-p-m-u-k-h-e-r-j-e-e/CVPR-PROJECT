@@ -1,0 +1,37 @@
+{
+  "source": "datasets/benchmark_fast",
+  "destination": "datasets/VideoMatting108_subset_even",
+  "max_sequences": 1,
+  "max_frames": 4,
+  "shuffle_sequences": false,
+  "random_frames": false,
+  "even_frames": true,
+  "seed": null,
+  "entries": [
+    {
+      "sequence": "vid_test_10s",
+      "frames": 4,
+      "source": "datasets/benchmark_fast/vid_test_10s",
+      "destination": "datasets/VideoMatting108_subset_even/vid_test_10s",
+      "frame_sampling": "even",
+      "images": [
+        "vid_test_10s/images/000000.png",
+        "vid_test_10s/images/000006.png",
+        "vid_test_10s/images/000013.png",
+        "vid_test_10s/images/000019.png"
+      ],
+      "alphas": [
+        "vid_test_10s/alpha/000000.png",
+        "vid_test_10s/alpha/000006.png",
+        "vid_test_10s/alpha/000013.png",
+        "vid_test_10s/alpha/000019.png"
+      ],
+      "frame_indices": [
+        0,
+        6,
+        13,
+        19
+      ]
+    }
+  ]
+}

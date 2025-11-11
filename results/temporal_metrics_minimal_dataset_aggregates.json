@@ -1,0 +1,18 @@
+{
+  "datasets/benchmark_minimal": {
+    "ema": {
+      "count": 1,
+      "FCD_delta_mean": -0.020384349749775182,
+      "FCD_pct_delta_mean": -76.17979499106077,
+      "HFTE_delta_mean": -0.0006705749951926956,
+      "HFTE_pct_delta_mean": -80.90041796224395
+    },
+    "ectss": {
+      "count": 1,
+      "FCD_delta_mean": -0.007731362078481411,
+      "FCD_pct_delta_mean": -28.893419970233346,
+      "HFTE_delta_mean": 0.0006233322760357513,
+      "HFTE_pct_delta_mean": 75.20089777006706
+    }
+  }
+}

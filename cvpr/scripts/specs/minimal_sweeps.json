@@ -1,0 +1,53 @@
+{
+  "defaults": {
+    "dataset": "datasets/benchmark_minimal",
+    "summary_dir": "results/sweeps",
+    "summary_suffix": "_summary.json",
+    "extra_args": [
+      "--cpu-only"
+    ],
+    "tags": [
+      "smoke",
+      "cpu"
+    ]
+  },
+  "runs": [
+    {
+      "name": "quick_list",
+      "runner": "quick",
+      "list_only": true,
+      "summary_dir": "results/sweeps/previews",
+      "summary_suffix": "_preview.json",
+      "env": {
+        "SWEEP_EXAMPLE_VAR": "quick_list"
+      },
+      "tags": [
+        "quick",
+        "preview"
+      ],
+      "extra_args": [
+        "--sequence-patterns",
+        "vid_test_*",
+        "--sequence-sample-count",
+        "1",
+        "--sequence-sample-seed",
+        "1"
+      ]
+    },
+    {
+      "name": "temporal_list",
+      "runner": "temporal",
+      "list_only": true,
+      "tags": [
+        "temporal"
+      ],
+      "extra_args": [
+        "--sequence-patterns",
+        "vid_test_*",
+        "--max-frames",
+        "3",
+        "--allow-missing-alpha"
+      ]
+    }
+  ]
+}

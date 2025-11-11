@@ -1,0 +1,7 @@
+model,method,sequence,frames,notes,fcd,hfte,eoj,edge_fcd,edge_hfte,tail_gain_fcd_percent,tail_gain_hfte_percent,edge_consistency_gain_percent
+modnet,Per-Frame,vid_test_10s,5,MODNet baseline on VideoMatting108 subset,0.03183356,0.00098933,0.01182682,0.17657609,0.03133974,0.00000000,0.00000000,0.00000000
+modnet,EMA-0.9,vid_test_10s,5,MODNet baseline on VideoMatting108 subset,0.00792675,0.00056414,0.00428990,0.07287476,0.01519601,85.43693918,42.60871984,60.70748245
+modnet,EC-TSS,vid_test_10s,5,MODNet baseline on VideoMatting108 subset,0.02426170,0.00124027,0.02009259,0.10470380,0.03996350,24.35963719,-4.84037599,16.08172480
+rvm,Per-Frame,vid_test_10s,5,RVM baseline on VideoMatting108 subset,0.01627707,0.00048198,0.01502969,0.10891186,0.01704110,0.00000000,0.00000000,0.00000000
+rvm,EMA-0.9,vid_test_10s,5,RVM baseline on VideoMatting108 subset,0.00425391,0.00030554,0.00419548,0.04765585,0.01027812,75.08682355,34.00996148,51.85657121
+rvm,EC-TSS,vid_test_10s,5,RVM baseline on VideoMatting108 subset,0.00897396,0.00052513,0.01538179,0.06035431,0.01753983,46.38442492,12.55640387,31.39782314

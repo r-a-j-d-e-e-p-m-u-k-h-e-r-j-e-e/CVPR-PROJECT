@@ -1,0 +1,7 @@
+run_id,notes,backend,providers,dataset,sequence_count,frame_limit,ema_decay,sample_count,sample_seed,sequence,method,FCD_mean,FCD_std,HFTE_mean,HFTE_std,frames,deltas
+per-seq-limit-test,limit-flag,modnet,CPUExecutionProvider,datasets/video_benchmark_generated,1,2,0.9,0,,desk_demo,per_frame,0.018374592065811157,0.0,0.001172263058833778,0.0,2,1
+per-seq-limit-test,limit-flag,modnet,CPUExecutionProvider,datasets/video_benchmark_generated,1,2,0.9,0,,desk_demo,ema,0.004267195705324411,0.0,0.0007942165830172598,0.0,2,1
+per-seq-limit-test,limit-flag,modnet,CPUExecutionProvider,datasets/video_benchmark_generated,1,2,0.9,0,,desk_demo,ectss,0.014021034352481365,0.0,0.0007674185908399522,0.0,2,1
+per-seq-limit-test,limit-flag,modnet,CPUExecutionProvider,datasets/video_benchmark_generated,1,2,0.9,0,,ALL,per_frame,0.018374592065811157,0.0,0.001172263058833778,0.0,2,1
+per-seq-limit-test,limit-flag,modnet,CPUExecutionProvider,datasets/video_benchmark_generated,1,2,0.9,0,,ALL,ema,0.004267195705324411,0.0,0.0007942165830172598,0.0,2,1
+per-seq-limit-test,limit-flag,modnet,CPUExecutionProvider,datasets/video_benchmark_generated,1,2,0.9,0,,ALL,ectss,0.014021034352481365,0.0,0.0007674185908399522,0.0,2,1

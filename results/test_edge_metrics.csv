@@ -1,0 +1,5 @@
+sequence,method,flow_compensated_delta,high_frequency_temporal_energy,sad,mse,EdgeConsistencyGain_percent
+seq1,EC-TSS,0.12,0.34,5.0,0.001,18.5
+seq1,EMA,0.20,0.50,5.5,0.0012,5.3
+seq2,EC-TSS,0.10,0.30,4.8,0.0009,20.1
+seq2,EMA,0.25,0.55,5.6,0.0015,4.9

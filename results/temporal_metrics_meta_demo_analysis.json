@@ -1,0 +1,262 @@
+{
+  "inputs": [
+    "results/temporal_metrics_meta_demo.csv"
+  ],
+  "baseline_method": "per_frame",
+  "sequence_summaries": [
+    {
+      "dataset": "/home/rajdeepmukherjee/CLAUDE/CVPR-claude/datasets/VideoMatting108_subset_meta",
+      "sequence": "ALL",
+      "run_id": "uid_meta_demo",
+      "baseline_method": "per_frame",
+      "baseline": {
+        "method": "per_frame",
+        "method_label": "Per-Frame",
+        "FCD_mean": 0.06738965958356857,
+        "HFTE_mean": 0.0011930378386750817,
+        "frames": 2,
+        "frame_pairs": 1
+      },
+      "methods": [
+        {
+          "method": "ectss",
+          "method_label": "EC-TSS",
+          "FCD_mean": 0.05114298686385155,
+          "FCD_delta": -0.016246672719717026,
+          "FCD_pct_delta": -24.10855436889372,
+          "HFTE_mean": 0.0011343405349180102,
+          "HFTE_delta": -5.8697303757071495e-05,
+          "HFTE_pct_delta": -4.919986764397791,
+          "frames": 2,
+          "frame_pairs": 1
+        },
+        {
+          "method": "ema",
+          "method_label": "EMA-0.9",
+          "FCD_mean": 0.009170527569949627,
+          "FCD_delta": -0.058219132013618946,
+          "FCD_pct_delta": -86.39178825561889,
+          "HFTE_mean": 0.0007843846105970442,
+          "HFTE_delta": -0.0004086532280780375,
+          "HFTE_pct_delta": -34.25316572790884,
+          "frames": 2,
+          "frame_pairs": 1
+        }
+      ],
+      "subset_manifest": {
+        "path": "/home/rajdeepmukherjee/CLAUDE/CVPR-claude/results/VideoMatting108_subset_meta_manifest.json",
+        "uid": "47e8f02a1d5ec1ecc82f7934f34c29dc82ae42d8482d3c52f75408248d00b030",
+        "destination": "/home/rajdeepmukherjee/CLAUDE/CVPR-claude/datasets/VideoMatting108_subset_meta",
+        "source": "datasets/benchmark_fast",
+        "entry_count": 1,
+        "hash_files": true,
+        "hash_algorithm": "sha256",
+        "copy_mode": "copy",
+        "max_sequences": 1,
+        "max_frames": 2,
+        "shuffle_sequences": false,
+        "random_frames": false,
+        "even_frames": false,
+        "verified": true,
+        "verified_at": "2025-11-10T02:30:36",
+        "verification_skip_hash": false,
+        "image_dir": "images",
+        "alpha_dir": "alpha",
+        "extensions": ".png,.jpg,.jpeg,.bmp",
+        "created_at": "2025-11-10T07:29:40.432833+00:00",
+        "command": "scripts/create_subset_dataset.py --source datasets/benchmark_fast --dest datasets/VideoMatting108_subset_meta --max-sequences 1 --max-frames 2 --manifest results/VideoMatting108_subset_meta_manifest.json --hash-files",
+        "tool": "create_subset_dataset.py",
+        "hostname": "DESKTOP-SHQABL6",
+        "user": "rajdeepmukherjee",
+        "python_version": "3.12.3",
+        "platform": "Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.39"
+      }
+    },
+    {
+      "dataset": "/home/rajdeepmukherjee/CLAUDE/CVPR-claude/datasets/VideoMatting108_subset_meta",
+      "sequence": "vid_test_10s",
+      "run_id": "uid_meta_demo",
+      "baseline_method": "per_frame",
+      "baseline": {
+        "method": "per_frame",
+        "method_label": "Per-Frame",
+        "FCD_mean": 0.06738965958356857,
+        "HFTE_mean": 0.0011930378386750817,
+        "frames": 2,
+        "frame_pairs": 1
+      },
+      "methods": [
+        {
+          "method": "ema",
+          "method_label": "EMA-0.9",
+          "FCD_mean": 0.009170527569949627,
+          "FCD_delta": -0.058219132013618946,
+          "FCD_pct_delta": -86.39178825561889,
+          "HFTE_mean": 0.0007843846105970442,
+          "HFTE_delta": -0.0004086532280780375,
+          "HFTE_pct_delta": -34.25316572790884,
+          "frames": 2,
+          "frame_pairs": 1
+        },
+        {
+          "method": "ectss",
+          "method_label": "EC-TSS",
+          "FCD_mean": 0.05114298686385155,
+          "FCD_delta": -0.016246672719717026,
+          "FCD_pct_delta": -24.10855436889372,
+          "HFTE_mean": 0.0011343405349180102,
+          "HFTE_delta": -5.8697303757071495e-05,
+          "HFTE_pct_delta": -4.919986764397791,
+          "frames": 2,
+          "frame_pairs": 1
+        }
+      ],
+      "subset_manifest": {
+        "path": "/home/rajdeepmukherjee/CLAUDE/CVPR-claude/results/VideoMatting108_subset_meta_manifest.json",
+        "uid": "47e8f02a1d5ec1ecc82f7934f34c29dc82ae42d8482d3c52f75408248d00b030",
+        "destination": "/home/rajdeepmukherjee/CLAUDE/CVPR-claude/datasets/VideoMatting108_subset_meta",
+        "source": "datasets/benchmark_fast",
+        "entry_count": 1,
+        "hash_files": true,
+        "hash_algorithm": "sha256",
+        "copy_mode": "copy",
+        "max_sequences": 1,
+        "max_frames": 2,
+        "shuffle_sequences": false,
+        "random_frames": false,
+        "even_frames": false,
+        "verified": true,
+        "verified_at": "2025-11-10T02:30:36",
+        "verification_skip_hash": false,
+        "image_dir": "images",
+        "alpha_dir": "alpha",
+        "extensions": ".png,.jpg,.jpeg,.bmp",
+        "created_at": "2025-11-10T07:29:40.432833+00:00",
+        "command": "scripts/create_subset_dataset.py --source datasets/benchmark_fast --dest datasets/VideoMatting108_subset_meta --max-sequences 1 --max-frames 2 --manifest results/VideoMatting108_subset_meta_manifest.json --hash-files",
+        "tool": "create_subset_dataset.py",
+        "hostname": "DESKTOP-SHQABL6",
+        "user": "rajdeepmukherjee",
+        "python_version": "3.12.3",
+        "platform": "Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.39"
+      }
+    }
+  ],
+  "method_aggregates": {
+    "ectss": {
+      "count": 2,
+      "FCD_delta_mean": -0.016246672719717026,
+      "FCD_pct_delta_mean": -24.10855436889372,
+      "HFTE_delta_mean": -5.8697303757071495e-05,
+      "HFTE_pct_delta_mean": -4.919986764397791
+    },
+    "ema": {
+      "count": 2,
+      "FCD_delta_mean": -0.058219132013618946,
+      "FCD_pct_delta_mean": -86.39178825561889,
+      "HFTE_delta_mean": -0.0004086532280780375,
+      "HFTE_pct_delta_mean": -34.25316572790884
+    }
+  },
+  "dataset_method_aggregates": {
+    "/home/rajdeepmukherjee/CLAUDE/CVPR-claude/datasets/VideoMatting108_subset_meta": {
+      "ectss": {
+        "count": 2,
+        "FCD_delta_mean": -0.016246672719717026,
+        "FCD_pct_delta_mean": -24.10855436889372,
+        "HFTE_delta_mean": -5.8697303757071495e-05,
+        "HFTE_pct_delta_mean": -4.919986764397791
+      },
+      "ema": {
+        "count": 2,
+        "FCD_delta_mean": -0.058219132013618946,
+        "FCD_pct_delta_mean": -86.39178825561889,
+        "HFTE_delta_mean": -0.0004086532280780375,
+        "HFTE_pct_delta_mean": -34.25316572790884
+      }
+    }
+  },
+  "manifest_method_aggregates": {
+    "uid_meta_demo": {
+      "manifest": {
+        "path": "/home/rajdeepmukherjee/CLAUDE/CVPR-claude/results/VideoMatting108_subset_meta_manifest.json",
+        "uid": "47e8f02a1d5ec1ecc82f7934f34c29dc82ae42d8482d3c52f75408248d00b030",
+        "destination": "/home/rajdeepmukherjee/CLAUDE/CVPR-claude/datasets/VideoMatting108_subset_meta",
+        "source": "datasets/benchmark_fast",
+        "entry_count": 1,
+        "hash_files": true,
+        "hash_algorithm": "sha256",
+        "copy_mode": "copy",
+        "max_sequences": 1,
+        "max_frames": 2,
+        "shuffle_sequences": false,
+        "random_frames": false,
+        "even_frames": false,
+        "verified": true,
+        "verified_at": "2025-11-10T02:30:36",
+        "verification_skip_hash": false,
+        "image_dir": "images",
+        "alpha_dir": "alpha",
+        "extensions": ".png,.jpg,.jpeg,.bmp",
+        "created_at": "2025-11-10T07:29:40.432833+00:00",
+        "command": "scripts/create_subset_dataset.py --source datasets/benchmark_fast --dest datasets/VideoMatting108_subset_meta --max-sequences 1 --max-frames 2 --manifest results/VideoMatting108_subset_meta_manifest.json --hash-files",
+        "tool": "create_subset_dataset.py",
+        "hostname": "DESKTOP-SHQABL6",
+        "user": "rajdeepmukherjee",
+        "python_version": "3.12.3",
+        "platform": "Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.39"
+      },
+      "methods": {
+        "ectss": {
+          "count": 2,
+          "FCD_delta_mean": -0.016246672719717026,
+          "FCD_pct_delta_mean": -24.10855436889372,
+          "HFTE_delta_mean": -5.8697303757071495e-05,
+          "HFTE_pct_delta_mean": -4.919986764397791
+        },
+        "ema": {
+          "count": 2,
+          "FCD_delta_mean": -0.058219132013618946,
+          "FCD_pct_delta_mean": -86.39178825561889,
+          "HFTE_delta_mean": -0.0004086532280780375,
+          "HFTE_pct_delta_mean": -34.25316572790884
+        }
+      }
+    }
+  },
+  "missing_baseline_groups": [],
+  "filtered_row_count": 6,
+  "total_row_count": 6,
+  "subset_manifest_runs": {
+    "uid_meta_demo": {
+      "path": "/home/rajdeepmukherjee/CLAUDE/CVPR-claude/results/VideoMatting108_subset_meta_manifest.json",
+      "uid": "47e8f02a1d5ec1ecc82f7934f34c29dc82ae42d8482d3c52f75408248d00b030",
+      "destination": "/home/rajdeepmukherjee/CLAUDE/CVPR-claude/datasets/VideoMatting108_subset_meta",
+      "source": "datasets/benchmark_fast",
+      "entry_count": 1,
+      "hash_files": true,
+      "hash_algorithm": "sha256",
+      "copy_mode": "copy",
+      "max_sequences": 1,
+      "max_frames": 2,
+      "shuffle_sequences": false,
+      "random_frames": false,
+      "even_frames": false,
+      "verified": true,
+      "verified_at": "2025-11-10T02:30:36",
+      "verification_skip_hash": false,
+      "image_dir": "images",
+      "alpha_dir": "alpha",
+      "extensions": ".png,.jpg,.jpeg,.bmp",
+      "created_at": "2025-11-10T07:29:40.432833+00:00",
+      "command": "scripts/create_subset_dataset.py --source datasets/benchmark_fast --dest datasets/VideoMatting108_subset_meta --max-sequences 1 --max-frames 2 --manifest results/VideoMatting108_subset_meta_manifest.json --hash-files",
+      "tool": "create_subset_dataset.py",
+      "hostname": "DESKTOP-SHQABL6",
+      "user": "rajdeepmukherjee",
+      "python_version": "3.12.3",
+      "platform": "Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.39"
+    }
+  },
+  "runs_missing_subset_manifest": [],
+  "unverified_subset_manifest_runs": [],
+  "subset_manifest_runs_missing_hash_check": []
+}

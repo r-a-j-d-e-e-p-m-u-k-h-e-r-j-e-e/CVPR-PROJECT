@@ -1,0 +1,27 @@
+{
+  "input": "results/per_frame_metrics.json",
+  "metric": "hair_fcd",
+  "metric_label": "Hair-weighted Flow-Compensated Delta",
+  "base_method": "Per-frame",
+  "target_method": "EC-TSS",
+  "top_k": 4,
+  "overall": {
+    "pairs": 4,
+    "mean_delta": 0.027977636316791177,
+    "median_delta": 0.0363098680973053,
+    "p90_delta": 0.04351086765527725,
+    "mean_percent": 4.640274928569596,
+    "median_percent": 20.242283526841916
+  },
+  "group_by": "dataset",
+  "groups": {
+    "datasets/benchmark_minimal": {
+      "pairs": 4,
+      "mean_delta": 0.027977636316791177,
+      "median_delta": 0.0363098680973053,
+      "p90_delta": 0.04351086765527725,
+      "mean_percent": 4.640274928569596,
+      "median_percent": 20.242283526841916
+    }
+  }
+}

@@ -1,0 +1,4 @@
+run_id,notes,backend,dataset,sequence,method,FCD_mean,FCD_std,HFTE_mean,HFTE_std,frames,deltas
+dataset-col,test,modnet,datasets/video_benchmark_generated,ALL,per_frame,nan,nan,nan,nan,0,0
+dataset-col,test,modnet,datasets/video_benchmark_generated,ALL,ema,nan,nan,nan,nan,0,0
+dataset-col,test,modnet,datasets/video_benchmark_generated,ALL,ectss,nan,nan,nan,nan,0,0

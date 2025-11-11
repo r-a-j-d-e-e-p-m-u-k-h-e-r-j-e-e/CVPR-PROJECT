@@ -1,0 +1,28 @@
+run_id,notes,dataset,sequence,sequence_index,frames,model_type,model_path,providers,input_size,downsample_ratio,method,ema_decay,fcd,hfte
+20251109-181354,cpu only test,datasets/benchmark_minimal,vid_test_10s,0,3,modnet,cvpr/models/modnet.onnx,CPUExecutionProvider,512x512,1.0,Per-frame,,0.04521758761256933,0.001274083275347948
+20251109-181354,cpu only test,datasets/benchmark_minimal,vid_test_10s,0,3,modnet,cvpr/models/modnet.onnx,CPUExecutionProvider,512x512,1.0,EMA-0.90,0.9,0.008445508079603314,0.0007870010158512741
+20251109-181354,cpu only test,datasets/benchmark_minimal,vid_test_10s,0,3,modnet,cvpr/models/modnet.onnx,CPUExecutionProvider,512x512,1.0,EC-TSS,,0.03419549576938152,0.0012128332164138556
+20251109-181832,multi seq sweep test,datasets/benchmark_minimal,vid_test_10s,0,3,modnet,cvpr/models/modnet.onnx,CPUExecutionProvider,512x512,1.0,Per-frame,,0.04521758761256933,0.001274083275347948
+20251109-181832,multi seq sweep test,datasets/benchmark_minimal,vid_test_10s,0,3,modnet,cvpr/models/modnet.onnx,CPUExecutionProvider,512x512,1.0,EMA-0.90,0.9,0.008445508079603314,0.0007870010158512741
+20251109-181832,multi seq sweep test,datasets/benchmark_minimal,vid_test_10s,0,3,modnet,cvpr/models/modnet.onnx,CPUExecutionProvider,512x512,1.0,EC-TSS,,0.03419549576938152,0.0012128332164138556
+20251109-182035,pattern test,datasets/benchmark_minimal,vid_test_10s,0,3,modnet,cvpr/models/modnet.onnx,CPUExecutionProvider,512x512,1.0,Per-frame,,0.04521758761256933,0.001274083275347948
+20251109-182035,pattern test,datasets/benchmark_minimal,vid_test_10s,0,3,modnet,cvpr/models/modnet.onnx,CPUExecutionProvider,512x512,1.0,EMA-0.90,0.9,0.008445508079603314,0.0007870010158512741
+20251109-182035,pattern test,datasets/benchmark_minimal,vid_test_10s,0,3,modnet,cvpr/models/modnet.onnx,CPUExecutionProvider,512x512,1.0,EC-TSS,,0.03419549576938152,0.0012128332164138556
+20251109-182150,manifest test,datasets/benchmark_minimal,vid_test_10s,0,3,modnet,cvpr/models/modnet.onnx,CPUExecutionProvider,512x512,1.0,Per-frame,,0.04521758761256933,0.001274083275347948
+20251109-182150,manifest test,datasets/benchmark_minimal,vid_test_10s,0,3,modnet,cvpr/models/modnet.onnx,CPUExecutionProvider,512x512,1.0,EMA-0.90,0.9,0.008445508079603314,0.0007870010158512741
+20251109-182150,manifest test,datasets/benchmark_minimal,vid_test_10s,0,3,modnet,cvpr/models/modnet.onnx,CPUExecutionProvider,512x512,1.0,EC-TSS,,0.03419549576938152,0.0012128332164138556
+20251109-182304,exclude noop test,datasets/benchmark_minimal,vid_test_10s,0,3,modnet,cvpr/models/modnet.onnx,CPUExecutionProvider,512x512,1.0,Per-frame,,0.04521758761256933,0.001274083275347948
+20251109-182304,exclude noop test,datasets/benchmark_minimal,vid_test_10s,0,3,modnet,cvpr/models/modnet.onnx,CPUExecutionProvider,512x512,1.0,EMA-0.90,0.9,0.008445508079603314,0.0007870010158512741
+20251109-182304,exclude noop test,datasets/benchmark_minimal,vid_test_10s,0,3,modnet,cvpr/models/modnet.onnx,CPUExecutionProvider,512x512,1.0,EC-TSS,,0.03419549576938152,0.0012128332164138556
+20251109-183301,summary test,datasets/benchmark_minimal,vid_test_10s,0,3,modnet,cvpr/models/modnet.onnx,CPUExecutionProvider,512x512,1.0,Per-frame,,0.04521758761256933,0.001274083275347948
+20251109-183301,summary test,datasets/benchmark_minimal,vid_test_10s,0,3,modnet,cvpr/models/modnet.onnx,CPUExecutionProvider,512x512,1.0,EMA-0.90,0.9,0.008445508079603314,0.0007870010158512741
+20251109-183301,summary test,datasets/benchmark_minimal,vid_test_10s,0,3,modnet,cvpr/models/modnet.onnx,CPUExecutionProvider,512x512,1.0,EC-TSS,,0.03419549576938152,0.0012128332164138556
+20251109-183548,frames meta test,datasets/benchmark_minimal,vid_test_10s,0,3,modnet,cvpr/models/modnet.onnx,CPUExecutionProvider,512x512,1.0,Per-frame,,0.04521758761256933,0.001274083275347948
+20251109-183548,frames meta test,datasets/benchmark_minimal,vid_test_10s,0,3,modnet,cvpr/models/modnet.onnx,CPUExecutionProvider,512x512,1.0,EMA-0.90,0.9,0.008445508079603314,0.0007870010158512741
+20251109-183548,frames meta test,datasets/benchmark_minimal,vid_test_10s,0,3,modnet,cvpr/models/modnet.onnx,CPUExecutionProvider,512x512,1.0,EC-TSS,,0.03419549576938152,0.0012128332164138556
+20251109-183733,planned frames + fps,datasets/benchmark_minimal,vid_test_10s,0,3,modnet,cvpr/models/modnet.onnx,CPUExecutionProvider,512x512,1.0,Per-frame,,0.04521758761256933,0.001274083275347948
+20251109-183733,planned frames + fps,datasets/benchmark_minimal,vid_test_10s,0,3,modnet,cvpr/models/modnet.onnx,CPUExecutionProvider,512x512,1.0,EMA-0.90,0.9,0.008445508079603314,0.0007870010158512741
+20251109-183733,planned frames + fps,datasets/benchmark_minimal,vid_test_10s,0,3,modnet,cvpr/models/modnet.onnx,CPUExecutionProvider,512x512,1.0,EC-TSS,,0.03419549576938152,0.0012128332164138556
+20251109-184001,sequence results test,datasets/benchmark_minimal,vid_test_10s,0,3,modnet,cvpr/models/modnet.onnx,CPUExecutionProvider,512x512,1.0,Per-frame,,0.04521758761256933,0.001274083275347948
+20251109-184001,sequence results test,datasets/benchmark_minimal,vid_test_10s,0,3,modnet,cvpr/models/modnet.onnx,CPUExecutionProvider,512x512,1.0,EMA-0.90,0.9,0.008445508079603314,0.0007870010158512741
+20251109-184001,sequence results test,datasets/benchmark_minimal,vid_test_10s,0,3,modnet,cvpr/models/modnet.onnx,CPUExecutionProvider,512x512,1.0,EC-TSS,,0.03419549576938152,0.0012128332164138556

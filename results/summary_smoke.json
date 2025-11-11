@@ -1,0 +1,114 @@
+{
+  "aggregate_rows": [
+    {
+      "FCD_mean": NaN,
+      "FCD_std": NaN,
+      "HFTE_mean": NaN,
+      "HFTE_std": NaN,
+      "backend": "modnet",
+      "dataset": "datasets/video_benchmark_generated",
+      "deltas": 0,
+      "ema_decay": 0.9,
+      "frame_limit": 1,
+      "frames": 0,
+      "method": "per_frame",
+      "notes": "summary",
+      "providers": "CPUExecutionProvider",
+      "run_id": "summary-test",
+      "sample_count": 1,
+      "sample_seed": 5,
+      "sequence": "ALL",
+      "sequence_count": 1
+    },
+    {
+      "FCD_mean": NaN,
+      "FCD_std": NaN,
+      "HFTE_mean": NaN,
+      "HFTE_std": NaN,
+      "backend": "modnet",
+      "dataset": "datasets/video_benchmark_generated",
+      "deltas": 0,
+      "ema_decay": 0.9,
+      "frame_limit": 1,
+      "frames": 0,
+      "method": "ema",
+      "notes": "summary",
+      "providers": "CPUExecutionProvider",
+      "run_id": "summary-test",
+      "sample_count": 1,
+      "sample_seed": 5,
+      "sequence": "ALL",
+      "sequence_count": 1
+    },
+    {
+      "FCD_mean": NaN,
+      "FCD_std": NaN,
+      "HFTE_mean": NaN,
+      "HFTE_std": NaN,
+      "backend": "modnet",
+      "dataset": "datasets/video_benchmark_generated",
+      "deltas": 0,
+      "ema_decay": 0.9,
+      "frame_limit": 1,
+      "frames": 0,
+      "method": "ectss",
+      "notes": "summary",
+      "providers": "CPUExecutionProvider",
+      "run_id": "summary-test",
+      "sample_count": 1,
+      "sample_seed": 5,
+      "sequence": "ALL",
+      "sequence_count": 1
+    }
+  ],
+  "aggregate_summary": {
+    "ectss": {
+      "FCD_mean": NaN,
+      "FCD_std": NaN,
+      "HFTE_mean": NaN,
+      "HFTE_std": NaN,
+      "deltas": 0,
+      "frames": 0
+    },
+    "ema": {
+      "FCD_mean": NaN,
+      "FCD_std": NaN,
+      "HFTE_mean": NaN,
+      "HFTE_std": NaN,
+      "deltas": 0,
+      "frames": 0
+    },
+    "per_frame": {
+      "FCD_mean": NaN,
+      "FCD_std": NaN,
+      "HFTE_mean": NaN,
+      "HFTE_std": NaN,
+      "deltas": 0,
+      "frames": 0
+    }
+  },
+  "backend": "modnet",
+  "dataset": "datasets/video_benchmark_generated",
+  "ema_decay": 0.9,
+  "frame_limit": 1,
+  "frames_processed": 0,
+  "generated_at": "2025-11-09T13:29:44",
+  "notes": "summary",
+  "output_csv": "results/summary_smoke.csv",
+  "providers": [
+    "CPUExecutionProvider"
+  ],
+  "run_id": "summary-test",
+  "sample_count": 1,
+  "sample_seed": 5,
+  "sequence_count": 1,
+  "sequence_stats": [
+    {
+      "frame_count": 120,
+      "name": "desk_demo",
+      "planned_frames": 1
+    }
+  ],
+  "total_available_frames": 120,
+  "total_planned_frames": 1
+}

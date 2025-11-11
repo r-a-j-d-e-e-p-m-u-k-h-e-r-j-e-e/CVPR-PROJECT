@@ -1,0 +1,2 @@
+method,edge_consistency_wins,edge_win_rate_percent,dataset_label,dataset_root,dataset_fingerprint
+EC-TSS,2,100.0,datasets/VideoMatting108,datasets/VideoMatting108,abc123fingerprint

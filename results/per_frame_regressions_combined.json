@@ -1,0 +1,8 @@
+{
+  "metric": "hair_fcd",
+  "metric_label": "Hair-weighted Flow-Compensated Delta",
+  "base_method": "Per-frame",
+  "target_method": "EC-TSS",
+  "regressions_k": 0,
+  "records": []
+}

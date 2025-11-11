@@ -1,0 +1,6 @@
+Auto manifest output: results/quick_sweep_summary_manifest.json
+Auto console report output: results/quick_sweep_summary.json.console.txt
+Resolved sequences:
+- vid_test_10s (50 frames, planned 15 frames)
+Total sequences: 1
+Total planned frames: 15 frames (available 50 frames)

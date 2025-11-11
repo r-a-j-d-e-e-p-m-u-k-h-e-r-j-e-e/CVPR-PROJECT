@@ -1,0 +1,35 @@
+{
+  "source": "datasets/benchmark_fast",
+  "destination": "datasets/VideoMatting108_subset_random",
+  "max_sequences": 1,
+  "max_frames": 4,
+  "shuffle_sequences": true,
+  "random_frames": true,
+  "seed": 7,
+  "entries": [
+    {
+      "sequence": "vid_test_10s",
+      "frames": 4,
+      "source": "datasets/benchmark_fast/vid_test_10s",
+      "destination": "datasets/VideoMatting108_subset_random/vid_test_10s",
+      "images": [
+        "vid_test_10s/images/000001.png",
+        "vid_test_10s/images/000004.png",
+        "vid_test_10s/images/000010.png",
+        "vid_test_10s/images/000012.png"
+      ],
+      "alphas": [
+        "vid_test_10s/alpha/000001.png",
+        "vid_test_10s/alpha/000004.png",
+        "vid_test_10s/alpha/000010.png",
+        "vid_test_10s/alpha/000012.png"
+      ],
+      "frame_indices": [
+        1,
+        4,
+        10,
+        12
+      ]
+    }
+  ]
+}

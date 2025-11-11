@@ -1,0 +1,7 @@
+run_id,notes,backend,providers,dataset,sequence_count,frame_limit,ema_decay,sample_count,sample_seed,min_frames_required,sequence,method,method_label,FCD_mean,FCD_std,HFTE_mean,HFTE_std,frames,deltas
+benchmark_fast_x1,benchmark_fast subset,modnet,CPUExecutionProvider,datasets/benchmark_fast,1,120,0.9,0,,15,vid_test_10s,per_frame,Per-Frame,0.033540416640646165,0.018870539029309474,0.0011059089713518532,0.00046209394790684894,20,19
+benchmark_fast_x1,benchmark_fast subset,modnet,CPUExecutionProvider,datasets/benchmark_fast,1,120,0.9,0,,15,vid_test_10s,ema,EMA-0.9,0.007821531623209777,0.001325041939338259,0.00028801442874139055,0.00023715081253928563,20,19
+benchmark_fast_x1,benchmark_fast subset,modnet,CPUExecutionProvider,datasets/benchmark_fast,1,120,0.9,0,,15,vid_test_10s,ectss,EC-TSS,0.02384859321050738,0.012347970601929192,0.0015014906744717767,0.00026056963394527696,20,19
+benchmark_fast_x1,benchmark_fast subset,modnet,CPUExecutionProvider,datasets/benchmark_fast,1,120,0.9,0,,15,ALL,ectss,EC-TSS,0.02384859321050738,0.012347970601929192,0.0015014906744717767,0.00026056963394527696,20,19
+benchmark_fast_x1,benchmark_fast subset,modnet,CPUExecutionProvider,datasets/benchmark_fast,1,120,0.9,0,,15,ALL,ema,EMA-0.9,0.007821531623209777,0.001325041939338259,0.00028801442874139055,0.00023715081253928563,20,19
+benchmark_fast_x1,benchmark_fast subset,modnet,CPUExecutionProvider,datasets/benchmark_fast,1,120,0.9,0,,15,ALL,per_frame,Per-Frame,0.033540416640646165,0.018870539029309474,0.0011059089713518532,0.00046209394790684894,20,19

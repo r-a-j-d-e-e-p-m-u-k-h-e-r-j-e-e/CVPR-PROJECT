@@ -1,0 +1,30 @@
+{
+  "allow_missing_alpha": false,
+  "alpha_dir": "alpha",
+  "available_frames": 60,
+  "dataset": "datasets/video_benchmark_generated",
+  "ema_decay": 0.9,
+  "frame_limit": 50,
+  "image_dir": "images",
+  "input_size": [
+    512,
+    512
+  ],
+  "max_frames": 50,
+  "mode": "list",
+  "notes": "",
+  "requested_sequences": [],
+  "run_id": "20251109-132704",
+  "sample_count": 0,
+  "sample_seed": null,
+  "sequence_count": 1,
+  "sequences": [
+    {
+      "frame_count": 60,
+      "name": "desk_demo",
+      "planned_frames": 50
+    }
+  ],
+  "timestamp": "2025-11-09T13:27:04",
+  "total_frames": 50
+}

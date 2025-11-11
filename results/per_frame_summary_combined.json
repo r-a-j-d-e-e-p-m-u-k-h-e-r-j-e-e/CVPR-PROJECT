@@ -1,0 +1,38 @@
+{
+  "inputs": [
+    "/home/rajdeepmukherjee/CLAUDE/CVPR-claude/results/per_frame_metrics.json",
+    "/home/rajdeepmukherjee/CLAUDE/CVPR-claude/results/per_frame_metrics_fast.json"
+  ],
+  "metric": "hair_fcd",
+  "metric_label": "Hair-weighted Flow-Compensated Delta",
+  "base_method": "Per-frame",
+  "target_method": "EC-TSS",
+  "top_k": 5,
+  "overall": {
+    "pairs": 7,
+    "mean_delta": 0.03993774950504303,
+    "median_delta": 0.038713663816452026,
+    "p90_delta": 0.04556681215763092,
+    "mean_percent": 22.423691478900356,
+    "median_percent": 20.866058318594206
+  },
+  "group_by": "dataset",
+  "groups": {
+    "datasets/benchmark_fast": {
+      "pairs": 4,
+      "mean_delta": 0.04034442454576492,
+      "median_delta": 0.0409524068236351,
+      "p90_delta": 0.04485411345958709,
+      "mean_percent": 22.788177921022715,
+      "median_percent": 23.097309966561
+    },
+    "datasets/benchmark_minimal": {
+      "pairs": 3,
+      "mean_delta": 0.03939551611741384,
+      "median_delta": 0.038713663816452026,
+      "p90_delta": 0.04419618248939514,
+      "mean_percent": 21.937709556070544,
+      "median_percent": 20.866058318594206
+    }
+  }
+}
