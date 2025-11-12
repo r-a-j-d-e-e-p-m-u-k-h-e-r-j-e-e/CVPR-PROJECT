@@ -46,7 +46,7 @@ class LearnedFusionNetwork(nn.Module):
     def __init__(
         self,
         base_in_channels: int = 4,  # current, warped, flow_mag, occlusion
-        aux_in_channels: int = 2,  # edge gate, hf energy
+        aux_in_channels: int = 3,  # edge gate, hf energy, uncertainty
         hidden_channels: int = 32,
         num_layers: int = 3,
         edge_bias_strength: float = 0.7,
@@ -112,6 +112,7 @@ class LearnedFusionNetwork(nn.Module):
         occlusion: Optional[torch.Tensor] = None,
         edge_gate: Optional[torch.Tensor] = None,
         hf_energy: Optional[torch.Tensor] = None,
+        uncertainty: Optional[torch.Tensor] = None,
     ) -> torch.Tensor:
         """Predict fusion weight.
 
@@ -147,6 +148,8 @@ class LearnedFusionNetwork(nn.Module):
                     aux_stack.append(edge_gate if edge_gate is not None else torch.zeros_like(current))
                 if self.aux_in_channels >= 2:
                     aux_stack.append(hf_energy if hf_energy is not None else torch.zeros_like(current))
+                if self.aux_in_channels >= 3:
+                    aux_stack.append(uncertainty if uncertainty is not None else torch.zeros_like(current))
                 if self.aux_in_channels > len(aux_stack):
                     aux_stack.extend([torch.zeros_like(current)] * (self.aux_in_channels - len(aux_stack)))
                 aux_inputs = torch.cat(aux_stack, dim=1)
